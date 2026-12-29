@@ -1,0 +1,143 @@
+{
+  "generated_at": "2026-12-24T17:39:20",
+  "source_host": "<server-user>@<server-ip> (RTX 3080 Ti 12GB)",
+  "remote_root": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13",
+  "local_root": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\rtdetr_l_s13",
+  "note": "All evaluation artefacts of RT-DETR-l seed13 copied from server. best.pt (~329MB) remains on server and is not downloaded.",
+  "n_files": 22,
+  "total_bytes": 18085768,
+  "files": [
+    {
+      "path": "args.yaml",
+      "bytes": 1885,
+      "sha256": "65e0a6318e179b5ffa9971fea8b27264e33051bce3da13bc20dffe84ab230182",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/args.yaml"
+    },
+    {
+      "path": "eval/summary.json",
+      "bytes": 6112,
+      "sha256": "f94dc0a17e36371013c1075b8a5abc72a53722da4d4557ff77c047e7bcb46b45",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval/summary.json"
+    },
+    {
+      "path": "eval_full/attr/hrsid200_injected.json",
+      "bytes": 811,
+      "sha256": "e551884dbe7cbef2086557802fdf21c0acad1d090263c3b455aa22d4d204b66b",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/attr/hrsid200_injected.json"
+    },
+    {
+      "path": "eval_full/attr/ssdd_injected.json",
+      "bytes": 814,
+      "sha256": "9463943922ca8f3e5b9a1693dd831be6b5c8d23bd1b5f8249ef44d3ca359462f",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/attr/ssdd_injected.json"
+    },
+    {
+      "path": "eval_full/coco_results_hrsid200_clean.json",
+      "bytes": 5962167,
+      "sha256": "c6816d46db05e271a43ba471225da796a740266754d53e3cb566916c97712466",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/coco_results_hrsid200_clean.json"
+    },
+    {
+      "path": "eval_full/coco_results_hrsid200_injected.json",
+      "bytes": 5963439,
+      "sha256": "45a4c5125194da5c1e54fa8296b0c89aca9265c95adaadb8562da612bc9dfd09",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/coco_results_hrsid200_injected.json"
+    },
+    {
+      "path": "eval_full/coco_results_ssdd_clean.json",
+      "bytes": 1343928,
+      "sha256": "86b2f2adafd1d005700a362bf129694114f60d55ae622f4d83ebf60d87ab78d7",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/coco_results_ssdd_clean.json"
+    },
+    {
+      "path": "eval_full/coco_results_ssdd_injected.json",
+      "bytes": 1343869,
+      "sha256": "751ffbf074bea09b634e29949a3ab38dda08dd263e3023cd2733dbf2aa3a6f2a",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/coco_results_ssdd_injected.json"
+    },
+    {
+      "path": "eval_full/coco_results_test.json",
+      "bytes": 1343928,
+      "sha256": "86b2f2adafd1d005700a362bf129694114f60d55ae622f4d83ebf60d87ab78d7",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/coco_results_test.json"
+    },
+    {
+      "path": "eval_full/fppi/hrsid200_clean/per_image.csv",
+      "bytes": 10435,
+      "sha256": "5e4654d2377c78fbe6d5eb2e5352eee574b5f95a7cec7f3a23d31e8d57ed1ee4",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/fppi/hrsid200_clean/per_image.csv"
+    },
+    {
+      "path": "eval_full/fppi/hrsid200_clean/summary.json",
+      "bytes": 662,
+      "sha256": "7a49492ca1305e1c88834dbb5eb46fb15c2d0757c6a83ea8cf421a7075cf3ffa",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/fppi/hrsid200_clean/summary.json"
+    },
+    {
+      "path": "eval_full/fppi/hrsid200_injected/per_image.csv",
+      "bytes": 10446,
+      "sha256": "ac25ccf5bd637a4c4d7bf5262baae3687481f025496be96b25bace001402a6b3",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/fppi/hrsid200_injected/per_image.csv"
+    },
+    {
+      "path": "eval_full/fppi/hrsid200_injected/summary.json",
+      "bytes": 664,
+      "sha256": "cca806b0417c758bbfe1e6c33a68ad7ca6c819080b06874c1c5d8a9bee52c6f5",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/fppi/hrsid200_injected/summary.json"
+    },
+    {
+      "path": "eval_full/fppi/ssdd_clean/per_image.csv",
+      "bytes": 1570,
+      "sha256": "0af80d9f67c465d82e20216fb0ec35730c338a276b163bd5d858f843880bc36f",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/fppi/ssdd_clean/per_image.csv"
+    },
+    {
+      "path": "eval_full/fppi/ssdd_clean/summary.json",
+      "bytes": 651,
+      "sha256": "045bf6000b6765c5c28b9a675a75e97550ada502a7bd5fb069fe5ffe1f735b38",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/fppi/ssdd_clean/summary.json"
+    },
+    {
+      "path": "eval_full/fppi/ssdd_injected/per_image.csv",
+      "bytes": 1576,
+      "sha256": "772f1835a0a58f42a0f6de93402f22f9003c9e0a763d07a1bc3b8039e0b197c1",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/fppi/ssdd_injected/per_image.csv"
+    },
+    {
+      "path": "eval_full/fppi/ssdd_injected/summary.json",
+      "bytes": 652,
+      "sha256": "d3d4257d7daf01bafe488b300a54f2ef1da8904bd6beb6cb9f26ce0ee188dc1e",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/fppi/ssdd_injected/summary.json"
+    },
+    {
+      "path": "eval_full/summary.json",
+      "bytes": 6112,
+      "sha256": "f94dc0a17e36371013c1075b8a5abc72a53722da4d4557ff77c047e7bcb46b45",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/eval_full/summary.json"
+    },
+    {
+      "path": "results.csv",
+      "bytes": 12005,
+      "sha256": "378c63571d5d7ea3e960025bbe3052d1f9b4815f0255b22bfb47f72d25d8798e",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/results.csv"
+    },
+    {
+      "path": "rtdetr_eval.log",
+      "bytes": 5587,
+      "sha256": "e4c838a5b3893086b3362e0d1e8d34d543d83d981cc9e6930a795c9ab21c7926",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/rtdetr_eval.log"
+    },
+    {
+      "path": "rtdetr_train.log",
+      "bytes": 2068100,
+      "sha256": "dac3071a859c819a843124302f132dd88aec412231881c2fad772e1b3fd89cf5",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/rtdetr_train.log"
+    },
+    {
+      "path": "run_config.json",
+      "bytes": 355,
+      "sha256": "9821985939cbb43d0e1c75d917e1acfcd0c99dec78b8ee131cda2818aa8236f0",
+      "remote": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13/run_config.json"
+    }
+  ]
+}

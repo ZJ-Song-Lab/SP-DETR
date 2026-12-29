@@ -1,0 +1,42 @@
+{
+  "conf": 0.3,
+  "n_images": 200,
+  "n_artefacts_total": 529,
+  "ghost_firing_rate": {
+    "ghost": {
+      "fired": 0,
+      "total": 0,
+      "rate": 0.0
+    },
+    "sidelobe": {
+      "fired": 4,
+      "total": 248,
+      "rate": 0.0161
+    },
+    "ALL": {
+      "fired": 96,
+      "total": 529,
+      "rate": 0.1815
+    },
+    "ghost_o1": {
+      "fired": 60,
+      "total": 161,
+      "rate": 0.3727
+    },
+    "ghost_o2": {
+      "fired": 32,
+      "total": 120,
+      "rate": 0.2667
+    }
+  },
+  "FPPI_clean": 0.145,
+  "FPPI_injected": 1.175,
+  "FPPI_delta": 1.03,
+  "n_fp_injected": 235,
+  "n_fp_on_artefact_iou": 94,
+  "n_fp_near_artefact_1.5x": 5,
+  "fp_artefact_frac": 0.4213,
+  "n_new_fp": 210,
+  "n_new_fp_attributed": 96,
+  "new_fp_attributed_frac": 0.4571
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "dataset": "SSDD",
+    "clean_file": "001031.jpg",
+    "injected_file": "001031.jpg",
+    "n_gt": 3,
+    "n_artefacts": 4,
+    "focus_artefact_index": 1,
+    "focus_artefact_change_8bit": 45.9671052631579,
+    "mean_artefact_change_8bit": 22.810710139318886,
+    "outside_artefact_change_8bit": 2.4796787480407763,
+    "artefact_to_outside_change_ratio": 6.555406918573272,
+    "difference_colorbar_vmax": 96.0,
+    "roi_xyxy": [
+      212,
+      0,
+      471,
+      190
+    ],
+    "artefact_changes_8bit": [
+      43.5625,
+      45.9671052631579,
+      0.8235294117647058,
+      0.8897058823529411
+    ]
+  },
+  {
+    "dataset": "HRSID",
+    "clean_file": "P0112_1800_2600_9000_9800.jpg",
+    "injected_file": "P0112_1800_2600_9000_9800.jpg",
+    "n_gt": 1,
+    "n_artefacts": 3,
+    "focus_artefact_index": 0,
+    "focus_artefact_change_8bit": 65.84371584699454,
+    "mean_artefact_change_8bit": 23.086543920970154,
+    "outside_artefact_change_8bit": 1.313801876166697,
+    "artefact_to_outside_change_ratio": 9.977753133824017,
+    "difference_colorbar_vmax": 20.0,
+    "roi_xyxy": [
+      15,
+      441,
+      296,
+      711
+    ],
+    "artefact_changes_8bit": [
+      65.84371584699454,
+      1.7087087087087087,
+      1.7072072072072073
+    ]
+  }
+]

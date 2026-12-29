@@ -1,0 +1,7 @@
+﻿dataset,artefact_type,host_fired,total,host_rate,sp_fired,sp_total,sp_rate
+SSDD,ghost_o1,15,58,0.2586,0,58,0.0
+SSDD,ghost_o2,2,23,0.087,0,23,0.0
+SSDD,sidelobe,6,88,0.0682,4,88,0.0455
+HRSID,ghost_o1,65,161,0.4037,9,161,0.0559
+HRSID,ghost_o2,30,120,0.25,0,120,0.0
+HRSID,sidelobe,6,248,0.0242,2,248,0.0081

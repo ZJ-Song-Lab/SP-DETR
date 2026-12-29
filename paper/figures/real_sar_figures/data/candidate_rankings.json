@@ -1,0 +1,5517 @@
+{
+  "SSDD": {
+    "clean": [
+      {
+        "dataset": "SSDD",
+        "file": "000729.jpg",
+        "n_gt": 7,
+        "host": {
+          "n_reported": 8,
+          "n_physical": 7,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 8,
+          "n_physical": 7,
+          "n_fp": 1
+        },
+        "score": 38.0
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000749.jpg",
+        "n_gt": 5,
+        "host": {
+          "n_reported": 6,
+          "n_physical": 6,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 6,
+          "n_physical": 6,
+          "n_fp": 0
+        },
+        "score": 36.0
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000231.jpg",
+        "n_gt": 5,
+        "host": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 30.0
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001029.jpg",
+        "n_gt": 5,
+        "host": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 30.0
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001151.jpg",
+        "n_gt": 5,
+        "host": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 30.0
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000229.jpg",
+        "n_gt": 4,
+        "host": {
+          "n_reported": 4,
+          "n_physical": 4,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 4,
+          "n_physical": 4,
+          "n_fp": 0
+        },
+        "score": 24.3
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001041.jpg",
+        "n_gt": 4,
+        "host": {
+          "n_reported": 4,
+          "n_physical": 4,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 4,
+          "n_physical": 4,
+          "n_fp": 0
+        },
+        "score": 24.3
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000741.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.6
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000761.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.6
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001031.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.6
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000631.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 4,
+          "n_physical": 3,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.200000000000003
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001101.jpg",
+        "n_gt": 5,
+        "host": {
+          "n_reported": 5,
+          "n_physical": 4,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 4,
+          "n_physical": 3,
+          "n_fp": 1
+        },
+        "score": 15.100000000000001
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000031.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000239.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000299.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000641.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000759.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001049.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001079.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001081.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001059.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 2,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.5
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000011.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000019.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000039.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000069.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000221.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000249.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000251.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000349.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000351.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000359.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000409.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000619.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000731.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001071.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      }
+    ],
+    "injection": [
+      {
+        "dataset": "SSDD",
+        "file": "001151.jpg",
+        "n_gt": 5,
+        "n_artefacts": 6,
+        "host_fired": [
+          0,
+          2,
+          3
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          2,
+          3
+        ],
+        "host": {
+          "n_reported": 14,
+          "n_physical": 5,
+          "n_fp": 9
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 112.0
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001031.jpg",
+        "n_gt": 3,
+        "n_artefacts": 4,
+        "host_fired": [
+          0,
+          1
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1
+        ],
+        "host": {
+          "n_reported": 7,
+          "n_physical": 3,
+          "n_fp": 4
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 70.8
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000021.jpg",
+        "n_gt": 1,
+        "n_artefacts": 2,
+        "host_fired": [
+          0,
+          1
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1
+        ],
+        "host": {
+          "n_reported": 1,
+          "n_physical": 0,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 67.6
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000299.jpg",
+        "n_gt": 2,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 4,
+          "n_physical": 2,
+          "n_fp": 2
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 36.2
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000011.jpg",
+        "n_gt": 1,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 34.6
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001029.jpg",
+        "n_gt": 5,
+        "n_artefacts": 6,
+        "host_fired": [
+          2
+        ],
+        "sp_fired": [],
+        "resolved": [
+          2
+        ],
+        "host": {
+          "n_reported": 9,
+          "n_physical": 5,
+          "n_fp": 4
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 34.0
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000761.jpg",
+        "n_gt": 3,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 5,
+          "n_physical": 3,
+          "n_fp": 2
+        },
+        "sp": {
+          "n_reported": 4,
+          "n_physical": 3,
+          "n_fp": 1
+        },
+        "score": 31.799999999999997
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001069.jpg",
+        "n_gt": 3,
+        "n_artefacts": 3,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 7,
+          "n_physical": 3,
+          "n_fp": 4
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 3,
+          "n_fp": 2
+        },
+        "score": 29.799999999999997
+      }
+    ],
+    "heatmap": [
+      {
+        "dataset": "SSDD",
+        "file": "001159.jpg",
+        "n_gt": 10,
+        "n_artefacts": 9,
+        "n_art_queries": 1,
+        "best_query": {
+          "query_index": 10,
+          "box": [
+            137.86973571777344,
+            254.87286376953125,
+            147.13868713378906,
+            273.6181335449219
+          ],
+          "raw": 0.4459180533885956,
+          "pv": 0.36161635327317443,
+          "p_art": 0.18905200064182281,
+          "artefact_index": 7,
+          "artefact_iou": 0.4279575027030446,
+          "gt_iou": 0.31957117655472206
+        },
+        "score": 1.9281040012836457
+      }
+    ],
+    "process": [
+      {
+        "dataset": "SSDD",
+        "file": "001031.jpg",
+        "n_gt": 3,
+        "n_artefacts": 4,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 22.810710139318886,
+        "outside_artefact_change_8bit": 2.4796787480407763,
+        "artefact_to_outside_change_ratio": 6.555406918573272,
+        "score": 8.553375124597995
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001029.jpg",
+        "n_gt": 5,
+        "n_artefacts": 6,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 36.232886904761905,
+        "outside_artefact_change_8bit": 15.481664130948008,
+        "artefact_to_outside_change_ratio": 2.198375516992035,
+        "score": 5.397558727012169
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001151.jpg",
+        "n_gt": 5,
+        "n_artefacts": 6,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 17.536233593816313,
+        "outside_artefact_change_8bit": 5.642994724573672,
+        "artefact_to_outside_change_ratio": 2.639808447980024,
+        "score": 5.353811232145035
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001079.jpg",
+        "n_gt": 2,
+        "n_artefacts": 3,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 21.416777666777666,
+        "outside_artefact_change_8bit": 8.277560820787393,
+        "artefact_to_outside_change_ratio": 2.30844917974464,
+        "score": 5.26842154536164
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000741.jpg",
+        "n_gt": 3,
+        "n_artefacts": 7,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 15.038074221729715,
+        "outside_artefact_change_8bit": 7.407244570772484,
+        "artefact_to_outside_change_ratio": 1.7887042651297547,
+        "score": 4.213450494075681
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000631.jpg",
+        "n_gt": 3,
+        "n_artefacts": 5,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 8.445198412698414,
+        "outside_artefact_change_8bit": 3.561795260674871,
+        "artefact_to_outside_change_ratio": 1.8512883481423568,
+        "score": 4.18443972884343
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001069.jpg",
+        "n_gt": 3,
+        "n_artefacts": 3,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 12.342501490757307,
+        "outside_artefact_change_8bit": 6.238698241452746,
+        "artefact_to_outside_change_ratio": 1.7050719727584984,
+        "score": 4.17078912171837
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001081.jpg",
+        "n_gt": 2,
+        "n_artefacts": 5,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 20.450061974789914,
+        "outside_artefact_change_8bit": 12.179448077656236,
+        "artefact_to_outside_change_ratio": 1.5516630024484794,
+        "score": 4.120483076966762
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000229.jpg",
+        "n_gt": 4,
+        "n_artefacts": 4,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 15.541424064969954,
+        "outside_artefact_change_8bit": 8.951207709988307,
+        "artefact_to_outside_change_ratio": 1.5617626038868218,
+        "score": 3.9890248768113983
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001089.jpg",
+        "n_gt": 5,
+        "n_artefacts": 6,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 23.455064177093973,
+        "outside_artefact_change_8bit": 17.092174848367147,
+        "artefact_to_outside_change_ratio": 1.2964203791790592,
+        "score": 3.689058140012706
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001019.jpg",
+        "n_gt": 3,
+        "n_artefacts": 3,
+        "kinds": [
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 2.47719298245614,
+        "outside_artefact_change_8bit": 0.6059617772117049,
+        "artefact_to_outside_change_ratio": 1.542498095289092,
+        "score": 3.6269041886395414
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000239.jpg",
+        "n_gt": 2,
+        "n_artefacts": 3,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 6.899355460575034,
+        "outside_artefact_change_8bit": 5.467235541268031,
+        "artefact_to_outside_change_ratio": 1.0668167900410626,
+        "score": 2.9510192281660665
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000759.jpg",
+        "n_gt": 2,
+        "n_artefacts": 5,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 4.8501765083942505,
+        "outside_artefact_change_8bit": 4.741172297167919,
+        "artefact_to_outside_change_ratio": 0.8448059485667777,
+        "score": 2.3550016753815624
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000729.jpg",
+        "n_gt": 7,
+        "n_artefacts": 7,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 11.23163136853714,
+        "outside_artefact_change_8bit": 13.845534512593732,
+        "artefact_to_outside_change_ratio": 0.7565663168954373,
+        "score": 2.1703927296421086
+      }
+    ],
+    "ablation": [
+      {
+        "dataset": "SSDD",
+        "file": "000021.jpg",
+        "n_gt": 1,
+        "n_artefacts": 2,
+        "stats": {
+          "host": {
+            "n_reported": 1,
+            "n_physical": 0,
+            "n_fp": 1
+          },
+          "injonly": {
+            "n_reported": 1,
+            "n_physical": 0,
+            "n_fp": 1
+          },
+          "nopv": {
+            "n_reported": 1,
+            "n_physical": 1,
+            "n_fp": 0
+          },
+          "full_raw": {
+            "n_reported": 1,
+            "n_physical": 1,
+            "n_fp": 0
+          }
+        },
+        "fired": {
+          "host": [
+            0,
+            1
+          ],
+          "injonly": [
+            0,
+            1
+          ],
+          "nopv": [],
+          "full_raw": []
+        },
+        "injonly_to_nopv_firing_reduction": 2,
+        "score": 86.7
+      }
+    ]
+  },
+  "HRSID": {
+    "clean": [
+      {
+        "dataset": "HRSID",
+        "file": "P0017_600_1400_8400_9200.jpg",
+        "n_gt": 8,
+        "host": {
+          "n_reported": 9,
+          "n_physical": 8,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 8,
+          "n_physical": 7,
+          "n_fp": 1
+        },
+        "score": 38.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0008_1200_2000_8400_9200.jpg",
+        "n_gt": 6,
+        "host": {
+          "n_reported": 6,
+          "n_physical": 6,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 6,
+          "n_physical": 6,
+          "n_fp": 0
+        },
+        "score": 35.7
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0073_600_1400_5400_6200.jpg",
+        "n_gt": 6,
+        "host": {
+          "n_reported": 6,
+          "n_physical": 6,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 6,
+          "n_physical": 6,
+          "n_fp": 0
+        },
+        "score": 35.7
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0135_1800_2600_4200_5000.jpg",
+        "n_gt": 6,
+        "host": {
+          "n_reported": 6,
+          "n_physical": 6,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 6,
+          "n_physical": 6,
+          "n_fp": 0
+        },
+        "score": 35.7
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0035_6260_7060_5400_6200.jpg",
+        "n_gt": 5,
+        "host": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 30.0
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0054_0_800_5400_6200.jpg",
+        "n_gt": 5,
+        "host": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 30.0
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0054_600_1400_5400_6200.jpg",
+        "n_gt": 5,
+        "host": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 30.0
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0065_1200_2000_5400_6200.jpg",
+        "n_gt": 5,
+        "host": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 30.0
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0075_0_800_5400_6200.jpg",
+        "n_gt": 5,
+        "host": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 30.0
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0077_0_800_4800_5600.jpg",
+        "n_gt": 5,
+        "host": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 30.0
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0032_1200_2000_4200_5000.jpg",
+        "n_gt": 4,
+        "host": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 4,
+          "n_physical": 4,
+          "n_fp": 0
+        },
+        "score": 24.8
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0065_1200_2000_4800_5600.jpg",
+        "n_gt": 4,
+        "host": {
+          "n_reported": 4,
+          "n_physical": 4,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 4,
+          "n_physical": 4,
+          "n_fp": 0
+        },
+        "score": 24.3
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0073_1200_2000_4200_5000.jpg",
+        "n_gt": 4,
+        "host": {
+          "n_reported": 4,
+          "n_physical": 4,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 4,
+          "n_physical": 4,
+          "n_fp": 0
+        },
+        "score": 24.3
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0081_1800_2600_3600_4400.jpg",
+        "n_gt": 4,
+        "host": {
+          "n_reported": 4,
+          "n_physical": 4,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 4,
+          "n_physical": 4,
+          "n_fp": 0
+        },
+        "score": 24.3
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0001_3600_4400_4200_5000.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0007_1800_2600_4200_5000.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0012_5460_6260_7200_8000.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0021_1200_2000_8400_9200.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0048_1200_2000_5400_6200.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0056_600_1400_3000_3800.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0068_600_1400_600_1400.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0070_1200_2000_4200_5000.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0113_4200_5000_9000_9800.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0114_1800_2600_7200_8000.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0118_0_800_7800_8600.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0135_1800_2600_5400_6200.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 18.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0133_2400_3200_0_800.jpg",
+        "n_gt": 7,
+        "host": {
+          "n_reported": 4,
+          "n_physical": 4,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 13.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0001_4800_5600_2400_3200.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 13.1
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0005_4760_5560_6600_7400.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0006_1200_2000_4800_5600.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0008_4200_5000_6000_6800.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0009_3000_3800_0_800.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0010_1200_2000_8400_9200.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0011_600_1400_7800_8600.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0013_3000_3800_2400_3200.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0026_0_800_7800_8600.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0027_4200_5000_0_800.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0033_3000_3800_4200_5000.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0033_4200_5000_3000_3800.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0035_4800_5600_1200_2000.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0036_3000_3800_3600_4400.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0036_3600_4400_3600_4400.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0039_3000_3800_7800_8600.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0041_1800_2600_2400_3200.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0042_2400_3200_6000_6800.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0045_2400_3200_3000_3800.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0049_1200_2000_1200_2000.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0051_1200_2000_3000_3800.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0053_0_800_4800_5600.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0057_600_1400_4200_5000.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0064_4500_5300_600_1400.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0067_600_1400_6700_7500.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0068_600_1400_0_800.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0069_1800_2600_1800_2600.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0075_600_1400_0_800.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0081_600_1400_1800_2600.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0108_0_800_6000_6800.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0113_3600_4400_8400_9200.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.9
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0001_1800_2600_7800_8600.jpg",
+        "n_gt": 4,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.8
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0072_0_800_6000_6800.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0123_5400_6200_4800_5600.jpg",
+        "n_gt": 5,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 12.0
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0096_600_1400_3000_3800.jpg",
+        "n_gt": 7,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 11.4
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0108_1800_2600_6600_7400.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 2,
+          "n_fp": 1
+        },
+        "score": 10.1
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0126_1200_2000_3000_3800.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 3,
+          "n_physical": 2,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 2,
+          "n_fp": 1
+        },
+        "score": 9.5
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0089_600_1400_3000_3800.jpg",
+        "n_gt": 6,
+        "host": {
+          "n_reported": 4,
+          "n_physical": 3,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 2,
+          "n_fp": 1
+        },
+        "score": 8.8
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0123_4800_5600_4800_5600.jpg",
+        "n_gt": 7,
+        "host": {
+          "n_reported": 4,
+          "n_physical": 3,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 2,
+          "n_fp": 1
+        },
+        "score": 8.5
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0008_600_1400_4200_5000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.7
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0056_3000_3800_3000_3800.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.4
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0121_3000_3800_600_1400.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.4
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0002_3000_3800_7200_8000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0002_3600_4400_1200_2000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0003_5260_6060_1200_2000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0004_2400_3200_4200_5000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0004_600_1400_3600_4400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0005_4760_5560_4200_5000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0008_1200_2000_4800_5600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0008_5160_5960_4800_5600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0009_1800_2600_3600_4400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0013_1200_2000_4800_5600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0013_600_1400_4800_5600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0014_3600_4400_4200_5000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0016_3000_3800_0_800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0020_2400_3200_1800_2600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0021_3600_4400_2400_3200.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0024_5860_6660_2400_3200.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0025_1800_2600_0_800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0026_2400_3200_5400_6200.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0026_4460_5260_0_800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0027_5400_6200_4200_5000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0029_5400_6200_6600_7400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0029_5560_6360_0_800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0032_3000_3800_600_1400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0035_2400_3200_1200_2000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0036_1200_2000_7800_8600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0036_5160_5960_600_1400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0037_1800_2600_4800_5600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0037_2400_3200_3000_3800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0039_1800_2600_7800_8600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0039_4800_5600_1800_2600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0039_4800_5600_4200_5000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0040_4200_5000_1200_2000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0040_4200_5000_4800_5600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0042_1800_2600_3000_3800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0043_5400_6200_6000_6800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0043_6700_7500_6600_7400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0047_3000_3800_0_800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0048_1200_2000_2400_3200.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0048_600_1400_3600_4400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0054_1800_2600_2400_3200.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0054_600_1400_1200_2000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0055_0_800_1200_2000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0055_3900_4700_3600_4400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0058_2400_3200_3600_4400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0060_3600_4400_3600_4400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0060_600_1400_4800_5600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0062_3500_4300_1200_2000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0062_3500_4300_1800_2600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0063_3600_4400_600_1400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0063_4200_5000_4200_5000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0066_2400_3200_4200_5000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0066_3900_4700_3000_3800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0066_3900_4700_3600_4400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0067_3600_4400_4200_5000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0070_1800_2600_1800_2600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0076_2400_3200_2400_3200.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0077_3500_4300_1800_2600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0077_600_1400_6000_6800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0078_1200_2000_3000_3800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0078_1800_2600_1800_2600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0081_1200_2000_3000_3800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0086_2700_3500_600_1400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0089_1200_2000_1200_2000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0093_1200_2000_0_800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0094_2200_3000_1800_2600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0098_1700_2500_4800_5600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0101_1500_2300_600_1400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0104_2200_3000_3000_3800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0108_1800_2600_600_1400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0108_3000_3800_5400_6200.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0110_1200_2000_3000_3800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0110_4800_5600_2400_3200.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0112_1800_2600_9000_9800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0112_600_1400_600_1400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0113_1200_2000_11400_12200.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0117_1200_2000_600_1400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0123_1800_2600_1800_2600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0125_2400_3200_10200_11000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0127_3000_3800_9000_9800.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0135_1800_2600_7800_8600.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0135_2400_3200_4200_5000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0135_3000_3800_9926_10726.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0135_3600_4400_8400_9200.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0137_8.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0137_94.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 7.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0062_600_1400_3600_4400.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 6.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0101_600_1400_2400_3200.jpg",
+        "n_gt": 5,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 6.5
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0128_600_1400_4200_5000.jpg",
+        "n_gt": 4,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 6.3
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0024_1200_2000_9589_10389.jpg",
+        "n_gt": 5,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 6.0
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0002_3000_3800_2400_3200.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "score": 4.4
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0036_2400_3200_7200_8000.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "score": 4.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0017_3600_4400_6600_7400.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "score": 3.8000000000000003
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0126_4200_5000_2400_3200.jpg",
+        "n_gt": 1,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "score": 3.8000000000000003
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0086_1800_2600_1800_2600.jpg",
+        "n_gt": 2,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "score": 3.5
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0131_12000_12800_7800_8600.jpg",
+        "n_gt": 3,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "score": 3.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0053_600_1400_2400_3200.jpg",
+        "n_gt": 4,
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "score": 2.9000000000000004
+      }
+    ],
+    "injection": [
+      {
+        "dataset": "HRSID",
+        "file": "P0081_1800_2600_3600_4400.jpg",
+        "n_gt": 4,
+        "n_artefacts": 4,
+        "host_fired": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "host": {
+          "n_reported": 12,
+          "n_physical": 4,
+          "n_fp": 8
+        },
+        "sp": {
+          "n_reported": 4,
+          "n_physical": 4,
+          "n_fp": 0
+        },
+        "score": 146.4
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0065_1200_2000_5400_6200.jpg",
+        "n_gt": 5,
+        "n_artefacts": 7,
+        "host_fired": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "host": {
+          "n_reported": 10,
+          "n_physical": 5,
+          "n_fp": 5
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 137.0
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0108_1800_2600_6600_7400.jpg",
+        "n_gt": 3,
+        "n_artefacts": 3,
+        "host_fired": [
+          0,
+          1,
+          2
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1,
+          2
+        ],
+        "host": {
+          "n_reported": 8,
+          "n_physical": 2,
+          "n_fp": 6
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 109.8
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0135_1800_2600_4200_5000.jpg",
+        "n_gt": 6,
+        "n_artefacts": 3,
+        "host_fired": [
+          0,
+          1,
+          2
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1,
+          2
+        ],
+        "host": {
+          "n_reported": 12,
+          "n_physical": 6,
+          "n_fp": 6
+        },
+        "sp": {
+          "n_reported": 6,
+          "n_physical": 6,
+          "n_fp": 0
+        },
+        "score": 108.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0051_1200_2000_3000_3800.jpg",
+        "n_gt": 2,
+        "n_artefacts": 5,
+        "host_fired": [
+          0,
+          1,
+          2
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1,
+          2
+        ],
+        "host": {
+          "n_reported": 8,
+          "n_physical": 2,
+          "n_fp": 6
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 108.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0054_600_1400_5400_6200.jpg",
+        "n_gt": 5,
+        "n_artefacts": 7,
+        "host_fired": [
+          0,
+          2
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          2
+        ],
+        "host": {
+          "n_reported": 14,
+          "n_physical": 5,
+          "n_fp": 9
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 77.0
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0005_4760_5560_6600_7400.jpg",
+        "n_gt": 2,
+        "n_artefacts": 2,
+        "host_fired": [
+          0,
+          1
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1
+        ],
+        "host": {
+          "n_reported": 6,
+          "n_physical": 2,
+          "n_fp": 4
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 73.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0077_0_800_4800_5600.jpg",
+        "n_gt": 5,
+        "n_artefacts": 2,
+        "host_fired": [
+          0,
+          1
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1
+        ],
+        "host": {
+          "n_reported": 9,
+          "n_physical": 5,
+          "n_fp": 4
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 72.0
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0118_0_800_7800_8600.jpg",
+        "n_gt": 3,
+        "n_artefacts": 5,
+        "host_fired": [
+          0,
+          1
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1
+        ],
+        "host": {
+          "n_reported": 8,
+          "n_physical": 3,
+          "n_fp": 5
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 71.8
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0039_3000_3800_7800_8600.jpg",
+        "n_gt": 2,
+        "n_artefacts": 2,
+        "host_fired": [
+          0,
+          1
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1
+        ],
+        "host": {
+          "n_reported": 5,
+          "n_physical": 2,
+          "n_fp": 3
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 71.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0032_3000_3800_600_1400.jpg",
+        "n_gt": 1,
+        "n_artefacts": 2,
+        "host_fired": [
+          0,
+          1
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1
+        ],
+        "host": {
+          "n_reported": 3,
+          "n_physical": 1,
+          "n_fp": 2
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 69.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0081_1200_2000_3000_3800.jpg",
+        "n_gt": 1,
+        "n_artefacts": 2,
+        "host_fired": [
+          0,
+          1
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1
+        ],
+        "host": {
+          "n_reported": 3,
+          "n_physical": 1,
+          "n_fp": 2
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 69.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0073_1200_2000_4200_5000.jpg",
+        "n_gt": 4,
+        "n_artefacts": 5,
+        "host_fired": [
+          3,
+          4
+        ],
+        "sp_fired": [],
+        "resolved": [
+          3,
+          4
+        ],
+        "host": {
+          "n_reported": 7,
+          "n_physical": 3,
+          "n_fp": 4
+        },
+        "sp": {
+          "n_reported": 4,
+          "n_physical": 4,
+          "n_fp": 0
+        },
+        "score": 69.4
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0121_3000_3800_600_1400.jpg",
+        "n_gt": 2,
+        "n_artefacts": 2,
+        "host_fired": [
+          0,
+          1
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1
+        ],
+        "host": {
+          "n_reported": 4,
+          "n_physical": 2,
+          "n_fp": 2
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 69.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0029_4200_5000_6600_7400.jpg",
+        "n_gt": 1,
+        "n_artefacts": 2,
+        "host_fired": [
+          0,
+          1
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1
+        ],
+        "host": {
+          "n_reported": 1,
+          "n_physical": 0,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 67.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0067_600_1400_6700_7500.jpg",
+        "n_gt": 2,
+        "n_artefacts": 2,
+        "host_fired": [
+          0,
+          1
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1
+        ],
+        "host": {
+          "n_reported": 3,
+          "n_physical": 2,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 67.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0001_4800_5600_2400_3200.jpg",
+        "n_gt": 3,
+        "n_artefacts": 6,
+        "host_fired": [
+          0,
+          1
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1
+        ],
+        "host": {
+          "n_reported": 6,
+          "n_physical": 3,
+          "n_fp": 3
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 66.8
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0075_0_800_5400_6200.jpg",
+        "n_gt": 5,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 10,
+          "n_physical": 4,
+          "n_fp": 6
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 43.0
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0114_1800_2600_7200_8000.jpg",
+        "n_gt": 3,
+        "n_artefacts": 3,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 7,
+          "n_physical": 3,
+          "n_fp": 4
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 37.8
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0001_1800_2600_7800_8600.jpg",
+        "n_gt": 4,
+        "n_artefacts": 3,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 6,
+          "n_physical": 2,
+          "n_fp": 4
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 37.4
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0068_600_1400_600_1400.jpg",
+        "n_gt": 3,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 5,
+          "n_physical": 3,
+          "n_fp": 2
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 35.8
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0053_600_1400_2400_3200.jpg",
+        "n_gt": 4,
+        "n_artefacts": 5,
+        "host_fired": [
+          0,
+          1
+        ],
+        "sp_fired": [
+          0
+        ],
+        "resolved": [
+          1
+        ],
+        "host": {
+          "n_reported": 5,
+          "n_physical": 1,
+          "n_fp": 4
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 2,
+          "n_fp": 1
+        },
+        "score": 35.4
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0009_1800_2600_3600_4400.jpg",
+        "n_gt": 1,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 34.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0043_6700_7500_6600_7400.jpg",
+        "n_gt": 1,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 34.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0044_1800_2600_5400_6200.jpg",
+        "n_gt": 1,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 34.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0047_3000_3800_0_800.jpg",
+        "n_gt": 1,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 34.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0058_2400_3200_3600_4400.jpg",
+        "n_gt": 1,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 34.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0067_3600_4400_4200_5000.jpg",
+        "n_gt": 1,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 34.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0078_1200_2000_3000_3800.jpg",
+        "n_gt": 1,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 34.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0078_1800_2600_1800_2600.jpg",
+        "n_gt": 1,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 34.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0094_2200_3000_1800_2600.jpg",
+        "n_gt": 1,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 34.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0113_1200_2000_11400_12200.jpg",
+        "n_gt": 1,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 34.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0009_3000_3800_0_800.jpg",
+        "n_gt": 2,
+        "n_artefacts": 3,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 4,
+          "n_physical": 2,
+          "n_fp": 2
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 34.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0013_3000_3800_2400_3200.jpg",
+        "n_gt": 2,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 3,
+          "n_physical": 2,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 34.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0069_1800_2600_1800_2600.jpg",
+        "n_gt": 2,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 3,
+          "n_physical": 2,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 2,
+          "n_fp": 0
+        },
+        "score": 34.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0054_0_800_5400_6200.jpg",
+        "n_gt": 5,
+        "n_artefacts": 4,
+        "host_fired": [
+          2
+        ],
+        "sp_fired": [],
+        "resolved": [
+          2
+        ],
+        "host": {
+          "n_reported": 8,
+          "n_physical": 5,
+          "n_fp": 3
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 34.0
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0007_1800_2600_4200_5000.jpg",
+        "n_gt": 3,
+        "n_artefacts": 3,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 5,
+          "n_physical": 3,
+          "n_fp": 2
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 33.8
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0113_4200_5000_9000_9800.jpg",
+        "n_gt": 3,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 4,
+          "n_physical": 3,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 33.8
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0135_1800_2600_5400_6200.jpg",
+        "n_gt": 3,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 4,
+          "n_physical": 3,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 33.8
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0037_1800_2600_4800_5600.jpg",
+        "n_gt": 1,
+        "n_artefacts": 4,
+        "host_fired": [
+          0,
+          1
+        ],
+        "sp_fired": [
+          0
+        ],
+        "resolved": [
+          1
+        ],
+        "host": {
+          "n_reported": 3,
+          "n_physical": 1,
+          "n_fp": 2
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "score": 33.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0062_3500_4300_1200_2000.jpg",
+        "n_gt": 1,
+        "n_artefacts": 2,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 33.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0135_1800_2600_7800_8600.jpg",
+        "n_gt": 1,
+        "n_artefacts": 2,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 33.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0035_4800_5600_1200_2000.jpg",
+        "n_gt": 2,
+        "n_artefacts": 2,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 5,
+          "n_physical": 2,
+          "n_fp": 3
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 2,
+          "n_fp": 1
+        },
+        "score": 33.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0049_1200_2000_1200_2000.jpg",
+        "n_gt": 2,
+        "n_artefacts": 4,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 4,
+          "n_physical": 2,
+          "n_fp": 2
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 33.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0014_3600_4400_4200_5000.jpg",
+        "n_gt": 1,
+        "n_artefacts": 3,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 32.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0029_5560_6360_0_800.jpg",
+        "n_gt": 1,
+        "n_artefacts": 3,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 32.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0112_1800_2600_9000_9800.jpg",
+        "n_gt": 1,
+        "n_artefacts": 3,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 32.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0126_1200_2000_3000_3800.jpg",
+        "n_gt": 2,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 4,
+          "n_physical": 2,
+          "n_fp": 2
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 2,
+          "n_fp": 1
+        },
+        "score": 32.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0077_3500_4300_1800_2600.jpg",
+        "n_gt": 1,
+        "n_artefacts": 4,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 1,
+          "n_fp": 0
+        },
+        "score": 31.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0017_600_1400_8400_9200.jpg",
+        "n_gt": 8,
+        "n_artefacts": 2,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 11,
+          "n_physical": 8,
+          "n_fp": 3
+        },
+        "sp": {
+          "n_reported": 8,
+          "n_physical": 7,
+          "n_fp": 1
+        },
+        "score": 30.799999999999997
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0126_4200_5000_2400_3200.jpg",
+        "n_gt": 1,
+        "n_artefacts": 3,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 3,
+          "n_physical": 1,
+          "n_fp": 2
+        },
+        "sp": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "score": 30.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0137_9.jpg",
+        "n_gt": 1,
+        "n_artefacts": 1,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 2,
+          "n_physical": 1,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 1,
+          "n_physical": 0,
+          "n_fp": 1
+        },
+        "score": 30.6
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0048_1200_2000_5400_6200.jpg",
+        "n_gt": 3,
+        "n_artefacts": 7,
+        "host_fired": [
+          0
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0
+        ],
+        "host": {
+          "n_reported": 5,
+          "n_physical": 3,
+          "n_fp": 2
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 29.8
+      }
+    ],
+    "heatmap": [
+      {
+        "dataset": "HRSID",
+        "file": "P0058_2400_3200_3600_4400.jpg",
+        "n_gt": 1,
+        "n_artefacts": 1,
+        "n_art_queries": 1,
+        "best_query": {
+          "query_index": 1,
+          "box": [
+            468.1144104003906,
+            226.07777404785156,
+            516.5584106445312,
+            251.5908966064453
+          ],
+          "raw": 0.133634552359581,
+          "pv": 0.0685972524372751,
+          "p_art": 0.486680269241333,
+          "artefact_index": 0,
+          "artefact_iou": 0.8008752065709412,
+          "gt_iou": 0.0
+        },
+        "score": 1.691533300280571
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0009_3000_3800_0_800.jpg",
+        "n_gt": 2,
+        "n_artefacts": 3,
+        "n_art_queries": 1,
+        "best_query": {
+          "query_index": 2,
+          "box": [
+            247.1326141357422,
+            372.42852783203125,
+            297.03790283203125,
+            418.9083557128906
+          ],
+          "raw": 0.16786153614521027,
+          "pv": 0.13500849138005555,
+          "p_art": 0.19571514427661896,
+          "artefact_index": 0,
+          "artefact_iou": 0.7932438972543442,
+          "gt_iou": 0.0
+        },
+        "score": 1.2807379692792893
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0053_600_1400_2400_3200.jpg",
+        "n_gt": 4,
+        "n_artefacts": 5,
+        "n_art_queries": 1,
+        "best_query": {
+          "query_index": 3,
+          "box": [
+            236.7431640625,
+            45.70655059814453,
+            288.63177490234375,
+            103.51719665527344
+          ],
+          "raw": 0.11505933851003647,
+          "pv": 0.10134522821360592,
+          "p_art": 0.11919163167476654,
+          "artefact_index": 1,
+          "artefact_iou": 0.537384543275463,
+          "gt_iou": 0.0
+        },
+        "score": 0.8636799558997155
+      }
+    ],
+    "process": [
+      {
+        "dataset": "HRSID",
+        "file": "P0112_1800_2600_9000_9800.jpg",
+        "n_gt": 1,
+        "n_artefacts": 3,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 23.086543920970154,
+        "outside_artefact_change_8bit": 1.313801876166697,
+        "artefact_to_outside_change_ratio": 9.977753133824017,
+        "score": 10.136079447711145
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0029_5560_6360_0_800.jpg",
+        "n_gt": 1,
+        "n_artefacts": 3,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 18.974179292929293,
+        "outside_artefact_change_8bit": 0.8421286506213187,
+        "artefact_to_outside_change_ratio": 10.300137987935654,
+        "score": 10.128485126649787
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0077_3500_4300_1800_2600.jpg",
+        "n_gt": 1,
+        "n_artefacts": 4,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 18.991601010101007,
+        "outside_artefact_change_8bit": 0.9405777192530402,
+        "artefact_to_outside_change_ratio": 9.78657068030812,
+        "score": 9.902955649786456
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0075_600_1400_0_800.jpg",
+        "n_gt": 2,
+        "n_artefacts": 3,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 18.42222222222222,
+        "outside_artefact_change_8bit": 0.8951507909053744,
+        "artefact_to_outside_change_ratio": 9.72071579244696,
+        "score": 9.881378367054714
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0053_600_1400_2400_3200.jpg",
+        "n_gt": 4,
+        "n_artefacts": 5,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 26.81300438855617,
+        "outside_artefact_change_8bit": 1.8977004195415372,
+        "artefact_to_outside_change_ratio": 9.253200989216968,
+        "score": 9.834749925506523
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0037_1800_2600_4800_5600.jpg",
+        "n_gt": 1,
+        "n_artefacts": 4,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 16.577415572232642,
+        "outside_artefact_change_8bit": 0.9417155986321668,
+        "artefact_to_outside_change_ratio": 8.537509604347068,
+        "score": 9.338252081642722
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0014_3600_4400_4200_5000.jpg",
+        "n_gt": 1,
+        "n_artefacts": 3,
+        "kinds": [
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 9.461445330071975,
+        "outside_artefact_change_8bit": 0.13328374251015718,
+        "artefact_to_outside_change_ratio": 8.348699425543181,
+        "score": 9.084792298914413
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0065_1200_2000_5400_6200.jpg",
+        "n_gt": 5,
+        "n_artefacts": 7,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 21.76474993160053,
+        "outside_artefact_change_8bit": 2.7374852604902964,
+        "artefact_to_outside_change_ratio": 5.823367428811038,
+        "score": 7.9543549294969615
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0051_1200_2000_3000_3800.jpg",
+        "n_gt": 2,
+        "n_artefacts": 5,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 16.719039171142306,
+        "outside_artefact_change_8bit": 2.0373960578873325,
+        "artefact_to_outside_change_ratio": 5.504398785178931,
+        "score": 7.751485911935437
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0090_2200_3000_3600_4400.jpg",
+        "n_gt": 4,
+        "n_artefacts": 7,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 18.57784458295581,
+        "outside_artefact_change_8bit": 2.4343006640663494,
+        "artefact_to_outside_change_ratio": 5.409498585065321,
+        "score": 7.628459513545349
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0118_0_800_7800_8600.jpg",
+        "n_gt": 3,
+        "n_artefacts": 5,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 18.3426906652386,
+        "outside_artefact_change_8bit": 2.5060292110184403,
+        "artefact_to_outside_change_ratio": 5.231756372021318,
+        "score": 7.60891357891587
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0049_1200_2000_1200_2000.jpg",
+        "n_gt": 2,
+        "n_artefacts": 4,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 13.72908715388554,
+        "outside_artefact_change_8bit": 1.6560147764587017,
+        "artefact_to_outside_change_ratio": 5.169055261127239,
+        "score": 7.490055446863729
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0002_5260_6060_2400_3200.jpg",
+        "n_gt": 1,
+        "n_artefacts": 4,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 15.951754385964913,
+        "outside_artefact_change_8bit": 2.309663073579361,
+        "artefact_to_outside_change_ratio": 4.819751748540761,
+        "score": 7.343583055353736
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0126_4200_5000_2400_3200.jpg",
+        "n_gt": 1,
+        "n_artefacts": 3,
+        "kinds": [
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 9.63575556241741,
+        "outside_artefact_change_8bit": 1.035410075640862,
+        "artefact_to_outside_change_ratio": 4.734061051252057,
+        "score": 7.134768725435091
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0007_1800_2600_4200_5000.jpg",
+        "n_gt": 3,
+        "n_artefacts": 3,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 13.100249210297058,
+        "outside_artefact_change_8bit": 1.985136454551487,
+        "artefact_to_outside_change_ratio": 4.3884925897852645,
+        "score": 6.950070187761588
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0112_600_1400_600_1400.jpg",
+        "n_gt": 1,
+        "n_artefacts": 3,
+        "kinds": [
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 6.204586166850318,
+        "outside_artefact_change_8bit": 0.4368320139719422,
+        "artefact_to_outside_change_ratio": 4.318240480805072,
+        "score": 6.730707632834851
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0096_2400_3200_3600_4400.jpg",
+        "n_gt": 6,
+        "n_artefacts": 7,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 23.376643211172226,
+        "outside_artefact_change_8bit": 5.098124123228071,
+        "artefact_to_outside_change_ratio": 3.833415446912499,
+        "score": 6.603512694857112
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0001_4800_5600_2400_3200.jpg",
+        "n_gt": 3,
+        "n_artefacts": 6,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 13.40884516357409,
+        "outside_artefact_change_8bit": 2.477908798574741,
+        "artefact_to_outside_change_ratio": 3.8554332330592116,
+        "score": 6.42265868359466
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0009_3000_3800_0_800.jpg",
+        "n_gt": 2,
+        "n_artefacts": 3,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 9.900442184821566,
+        "outside_artefact_change_8bit": 1.6705826712069618,
+        "artefact_to_outside_change_ratio": 3.7072217578447373,
+        "score": 6.333404760192951
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0114_1800_2600_7200_8000.jpg",
+        "n_gt": 3,
+        "n_artefacts": 3,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 14.672709235209235,
+        "outside_artefact_change_8bit": 3.306490838982837,
+        "artefact_to_outside_change_ratio": 3.4071149304185737,
+        "score": 6.1930623353765135
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0054_600_1400_5400_6200.jpg",
+        "n_gt": 5,
+        "n_artefacts": 7,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 15.65211945701795,
+        "outside_artefact_change_8bit": 3.5322600289747306,
+        "artefact_to_outside_change_ratio": 3.4534910523566555,
+        "score": 6.064316762756982
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0126_3000_3800_6600_7400.jpg",
+        "n_gt": 4,
+        "n_artefacts": 5,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 30.191437765803705,
+        "outside_artefact_change_8bit": 13.304867452368164,
+        "artefact_to_outside_change_ratio": 2.110570955399208,
+        "score": 5.164968318118929
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0048_1200_2000_5400_6200.jpg",
+        "n_gt": 3,
+        "n_artefacts": 7,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 10.60682544438101,
+        "outside_artefact_change_8bit": 3.0300682833816137,
+        "artefact_to_outside_change_ratio": 2.6319220168351265,
+        "score": 5.137252720822773
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0065_1200_2000_4800_5600.jpg",
+        "n_gt": 4,
+        "n_artefacts": 3,
+        "kinds": [
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 8.240722571079713,
+        "outside_artefact_change_8bit": 2.651223376389049,
+        "artefact_to_outside_change_ratio": 2.2569757370554364,
+        "score": 4.7704179842922745
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0089_600_1400_3000_3800.jpg",
+        "n_gt": 6,
+        "n_artefacts": 5,
+        "kinds": [
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 12.095973398582094,
+        "outside_artefact_change_8bit": 5.390592680481707,
+        "artefact_to_outside_change_ratio": 1.8927780259765092,
+        "score": 4.291748382269804
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0133_0_800_0_800.jpg",
+        "n_gt": 3,
+        "n_artefacts": 4,
+        "kinds": [
+          "ghost_o1",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 15.22228463500785,
+        "outside_artefact_change_8bit": 7.799740012242142,
+        "artefact_to_outside_change_ratio": 1.7298561791405997,
+        "score": 4.253664243752885
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0131_12000_12800_7800_8600.jpg",
+        "n_gt": 3,
+        "n_artefacts": 5,
+        "kinds": [
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 7.778150095854066,
+        "outside_artefact_change_8bit": 3.3101073345259393,
+        "artefact_to_outside_change_ratio": 1.8046302544596768,
+        "score": 4.098431357652316
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0131_9600_10400_3600_4400.jpg",
+        "n_gt": 1,
+        "n_artefacts": 4,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 12.779667732764748,
+        "outside_artefact_change_8bit": 8.240548219818088,
+        "artefact_to_outside_change_ratio": 1.382998868547253,
+        "score": 3.676828925241615
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0126_4200_5000_1200_2000.jpg",
+        "n_gt": 4,
+        "n_artefacts": 6,
+        "kinds": [
+          "ghost_o1",
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 8.068816660837033,
+        "outside_artefact_change_8bit": 10.324151265649421,
+        "artefact_to_outside_change_ratio": 0.7125316919169836,
+        "score": 2.073955688672714
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0101_600_1400_2400_3200.jpg",
+        "n_gt": 5,
+        "n_artefacts": 3,
+        "kinds": [
+          "ghost_o2",
+          "sidelobe"
+        ],
+        "mean_artefact_change_8bit": 6.285817691080848,
+        "outside_artefact_change_8bit": 11.203438426840599,
+        "artefact_to_outside_change_ratio": 0.5150857874003475,
+        "score": 1.6304627815521937
+      }
+    ]
+  }
+}

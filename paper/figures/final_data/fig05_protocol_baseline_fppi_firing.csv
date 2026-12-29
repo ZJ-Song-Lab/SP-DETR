@@ -1,0 +1,5 @@
+﻿dataset,condition,host_fppi,sp_detr_fppi,host_firing,sp_detr_firing
+SSDD,clean,0.3913,0.3696,,
+SSDD,injected,2.0217,0.413,0.1361,0.0237
+HRSID (zero-shot),clean,0.17,0.14,,
+HRSID (zero-shot),injected,1.145,0.185,0.1909,0.0208

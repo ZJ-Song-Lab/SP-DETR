@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-24T20:55:32",
+  "source_host": "<server-user>@<server-ip> (RTX 3080 Ti 12GB)",
+  "remote_root": "C:/Users/<server-user>/Documents/code/runs/sota/dfine_s_s13",
+  "local_root": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\dfine_s_s13",
+  "note": "D-FINE-S seed13 training/eval artefacts copied from server; best_stg1.pth/last.pth remain on server.",
+  "n_files": 22,
+  "total_bytes": 13301046,
+  "files": [
+    {
+      "path": "dfine_hgnetv2_s_ssdd.yml",
+      "bytes": 1115,
+      "sha256": "5bbe26ac65fc2733fc9b5381028d85e4c58e686edcbe36583664a019e24ac933"
+    },
+    {
+      "path": "eval/000.pth",
+      "bytes": 247888,
+      "sha256": "bcf0e129de07226301e6ec6bfb6176e8d06209ef9f28fe1729dcaac400957a56"
+    },
+    {
+      "path": "eval/050.pth",
+      "bytes": 268240,
+      "sha256": "f7c2a3a85f3e0fca6a2158996e8c561ed7845a47d93715c2cb9561f72ba6a8e7"
+    },
+    {
+      "path": "eval/attr/hrsid200_injected.json",
+      "bytes": 818,
+      "sha256": "7b96672b62fe8481bbd430d5d1fec61a2dc33b27c375fb2eb1eff36f21563ca4"
+    },
+    {
+      "path": "eval/attr/ssdd_injected.json",
+      "bytes": 815,
+      "sha256": "8fdb1012360a1b4abb0a24a5c91249c57be98557013c3ca1ede5ca0fa29ba988"
+    },
+    {
+      "path": "eval/coco_results_hrsid200_clean.json",
+      "bytes": 4168583,
+      "sha256": "0e9e0c648b2485a162fe85676a757af0b0717c47021ef1e7403fa069bfb823af"
+    },
+    {
+      "path": "eval/coco_results_hrsid200_injected.json",
+      "bytes": 4316501,
+      "sha256": "e9f671d9e5c8c35eac455c891df278f1b9ef725aabb296f5bebcbf425a34919c"
+    },
+    {
+      "path": "eval/coco_results_ssdd_clean.json",
+      "bytes": 1266212,
+      "sha256": "d5af6c91a26046382bca7cf473dba1fb01d97a4e6a6bf489972938d0da120d76"
+    },
+    {
+      "path": "eval/coco_results_ssdd_injected.json",
+      "bytes": 1267839,
+      "sha256": "4cccc320df88b75400e96ef65759a19632b3d4617c280d904bd061e3ffa75919"
+    },
+    {
+      "path": "eval/coco_results_test.json",
+      "bytes": 1266212,
+      "sha256": "d5af6c91a26046382bca7cf473dba1fb01d97a4e6a6bf489972938d0da120d76"
+    },
+    {
+      "path": "eval/fppi/hrsid200_clean/per_image.csv",
+      "bytes": 10436,
+      "sha256": "d95cfd8e5fe2cbd71736faecdd85f830721ed3fd9efb3ae33f4700dd4d83c1ef"
+    },
+    {
+      "path": "eval/fppi/hrsid200_clean/summary.json",
+      "bytes": 656,
+      "sha256": "081b5258c2bea737ac50f38fe76239b7a54d4b3be056f3c57df634ba5e110c24"
+    },
+    {
+      "path": "eval/fppi/hrsid200_injected/per_image.csv",
+      "bytes": 10445,
+      "sha256": "a29d3570cc4f3f439ac9c81a1e0cd12e4c675454024a7f37ae8e58347c56e12b"
+    },
+    {
+      "path": "eval/fppi/hrsid200_injected/summary.json",
+      "bytes": 658,
+      "sha256": "7c09580a1f4418a3d37cab12b89dba0359e196b339bd9f0c24993e0eb7b98474"
+    },
+    {
+      "path": "eval/fppi/ssdd_clean/per_image.csv",
+      "bytes": 1571,
+      "sha256": "aff2370efdba4268a287cc7a917862a0a9b2ae9628005f8b2d2e2ca9906c94d5"
+    },
+    {
+      "path": "eval/fppi/ssdd_clean/summary.json",
+      "bytes": 651,
+      "sha256": "3dcf81268e14add3f914cb3e31b1a5182f47cff9ba2bddf3af407900575c1872"
+    },
+    {
+      "path": "eval/fppi/ssdd_injected/per_image.csv",
+      "bytes": 1578,
+      "sha256": "145ba1080d5e0bd452fd11c6b796376e3a42f7c6b00d8a7315f1777cbe6c498f"
+    },
+    {
+      "path": "eval/fppi/ssdd_injected/summary.json",
+      "bytes": 650,
+      "sha256": "0f5f8bc2f10dadaa2cb120d74a6bbfba343e2a4ebf8b45c8aa9dabf493aefda7"
+    },
+    {
+      "path": "eval/latest.pth",
+      "bytes": 260956,
+      "sha256": "80c3c07b6ef1363648bfd4dc36cbf1be61b235d388980d3de5620abd1bccd188"
+    },
+    {
+      "path": "eval/summary.json",
+      "bytes": 6117,
+      "sha256": "4c374e491985fd79102cb899f94bcd85e263b0655bce3269876082a9b8111429"
+    },
+    {
+      "path": "log.txt",
+      "bytes": 202453,
+      "sha256": "15b493f3b38a1941ef249cacbb87d6fb0d50b0a04b4925d6cb321241f071a917"
+    },
+    {
+      "path": "run_config.json",
+      "bytes": 652,
+      "sha256": "2cb37e6a6ffafc0e533abe0540cf2cdb4f961b34a1e6ab2e20b1fdd1000f47e2"
+    }
+  ]
+}

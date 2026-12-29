@@ -1,0 +1,19 @@
+{
+  "name": "dfine_s_s13",
+  "weights": "weights\\sota\\dfine_s_coco.pth",
+  "params": 10220441,
+  "protocol": {
+    "epochs": 100,
+    "patience": null,
+    "early_stopping": "none (official D-FINE schedule)",
+    "imgsz": 640,
+    "batch": 8,
+    "val_batch": 16,
+    "seed": 13,
+    "optimizer": "AdamW (official D-FINE config: backbone lr 2e-4, head lr 4e-4, weight_decay 1e-4)",
+    "backbone": "HGNetv2-B0",
+    "config": "dfine_hgnetv2_s_ssdd.yml",
+    "data": "C:\\Users\\<server-user>\\Documents\\code\\dataset_ssdd_yolo\\images\\{train,val} + dataset_ssdd/{train,val}_ann.json",
+    "selection": "best_stg1.pth by validation COCO mAP50-95"
+  }
+}

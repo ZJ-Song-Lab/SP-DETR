@@ -1,0 +1,14 @@
+# RF-DETR × SSDD 实验工程依赖
+# 安装 RF-DETR 本地源码: pip install -e background/RF-DETR
+# 远程服务器训练附加: pip install -e background/RF-DETR[train]
+
+torch>=2.1
+numpy
+pillow
+tqdm
+pycocotools
+matplotlib
+opencv-python
+paramiko          # 仅本地编排远程训练需要
+onnx
+onnxruntime       # M0-3 导出契约检查 / N4 PTQ

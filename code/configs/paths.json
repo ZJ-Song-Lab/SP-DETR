@@ -1,0 +1,6 @@
+{
+  "ssdd_src": "D:/yolo/data/SSDD",
+  "dataset_ssdd": "D:/3-dinghuibianyuan/code/dataset_ssdd",
+  "rfdetr_repo": "D:/3-dinghuibianyuan/background/RF-DETR",
+  "runs_dir": "D:/3-dinghuibianyuan/code/runs"
+}

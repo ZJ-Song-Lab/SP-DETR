@@ -1,0 +1,90 @@
+[
+  {
+    "dataset": "SSDD",
+    "file": "000729.jpg",
+    "condition": "clean",
+    "n_gt": 7,
+    "host": {
+      "n_reported": 8,
+      "n_physical": 7,
+      "n_fp": 1
+    },
+    "sp": {
+      "n_reported": 8,
+      "n_physical": 7,
+      "n_fp": 1
+    },
+    "roi_xyxy": [
+      162,
+      124,
+      342,
+      304
+    ]
+  },
+  {
+    "dataset": "SSDD",
+    "file": "000749.jpg",
+    "condition": "clean",
+    "n_gt": 5,
+    "host": {
+      "n_reported": 6,
+      "n_physical": 6,
+      "n_fp": 0
+    },
+    "sp": {
+      "n_reported": 6,
+      "n_physical": 6,
+      "n_fp": 0
+    },
+    "roi_xyxy": [
+      169,
+      110,
+      470,
+      290
+    ]
+  },
+  {
+    "dataset": "HRSID",
+    "file": "P0017_600_1400_8400_9200.jpg",
+    "condition": "clean",
+    "n_gt": 8,
+    "host": {
+      "n_reported": 9,
+      "n_physical": 8,
+      "n_fp": 1
+    },
+    "sp": {
+      "n_reported": 8,
+      "n_physical": 7,
+      "n_fp": 1
+    },
+    "roi_xyxy": [
+      366,
+      0,
+      616,
+      250
+    ]
+  },
+  {
+    "dataset": "HRSID",
+    "file": "P0008_1200_2000_8400_9200.jpg",
+    "condition": "clean",
+    "n_gt": 6,
+    "host": {
+      "n_reported": 6,
+      "n_physical": 6,
+      "n_fp": 0
+    },
+    "sp": {
+      "n_reported": 6,
+      "n_physical": 6,
+      "n_fp": 0
+    },
+    "roi_xyxy": [
+      91,
+      387,
+      341,
+      637
+    ]
+  }
+]

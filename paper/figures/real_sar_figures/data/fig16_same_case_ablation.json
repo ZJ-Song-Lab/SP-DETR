@@ -1,0 +1,99 @@
+[
+  {
+    "dataset": "SSDD",
+    "file": "000021.jpg",
+    "condition": "controlled_injection",
+    "roi_xyxy": [
+      131,
+      111,
+      341,
+      321
+    ],
+    "n_gt": 1,
+    "n_artefacts": 2,
+    "stats": {
+      "host": {
+        "n_reported": 1,
+        "n_physical": 0,
+        "n_fp": 1
+      },
+      "injonly": {
+        "n_reported": 1,
+        "n_physical": 0,
+        "n_fp": 1
+      },
+      "nopv": {
+        "n_reported": 1,
+        "n_physical": 1,
+        "n_fp": 0
+      },
+      "full_raw": {
+        "n_reported": 1,
+        "n_physical": 1,
+        "n_fp": 0
+      }
+    },
+    "fired": {
+      "host": [
+        0,
+        1
+      ],
+      "injonly": [
+        0,
+        1
+      ],
+      "nopv": [],
+      "full_raw": []
+    },
+    "plotted_detections": {
+      "host": [
+        {
+          "box_xyxy": [
+            194.42816162109375,
+            202.46946716308594,
+            269.07452392578125,
+            233.30755615234375
+          ],
+          "score": 0.5855450630187988,
+          "physical_overlap": false
+        }
+      ],
+      "injonly": [
+        {
+          "box_xyxy": [
+            198.4696807861328,
+            202.43667602539062,
+            267.9498291015625,
+            235.509033203125
+          ],
+          "score": 0.4546128511428833,
+          "physical_overlap": false
+        }
+      ],
+      "nopv": [
+        {
+          "box_xyxy": [
+            166.18411254882812,
+            201.1527099609375,
+            269.32635498046875,
+            235.197265625
+          ],
+          "score": 0.8339722752571106,
+          "physical_overlap": true
+        }
+      ],
+      "full_raw": [
+        {
+          "box_xyxy": [
+            166.26441955566406,
+            201.904296875,
+            270.5075988769531,
+            235.51177978515625
+          ],
+          "score": 0.7776405811309814,
+          "physical_overlap": true
+        }
+      ]
+    }
+  }
+]

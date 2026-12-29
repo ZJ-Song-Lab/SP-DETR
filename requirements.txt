@@ -1,0 +1,21 @@
+# SP-DETR core dependencies
+# PyTorch must be installed separately with the CUDA build matching your machine:
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+numpy>=1.24,<3
+scipy>=1.10
+matplotlib>=3.7
+pillow>=10
+opencv-python>=4.8
+pandas>=2
+PyYAML>=6
+tqdm>=4
+pycocotools>=2.0.7
+
+# RF-DETR / SP-DETR host runtime (install upstream RF-DETR separately; see README)
+# pip install -e external/RF-DETR[train]
+
+# External baselines (optional; use per-model environment)
+ultralytics==8.4.189
+faster-coco-eval>=1.8.1
+loguru>=0.7
+tensorboard>=2.14

@@ -1,0 +1,395 @@
+{
+  "generated_by": "D:\\3-dinghuibianyuan\\kimipaper\\figures\\generate_sota_real_sar_figures.py",
+  "python": "3.12.10",
+  "matplotlib": "3.11.1",
+  "numpy": "2.5.3",
+  "settings": {
+    "conf": 0.3,
+    "iou_tp": 0.5,
+    "iou_art": 0.3,
+    "near_lo": 0.01,
+    "near_hi": 0.6,
+    "gap_eval": "land_cache_v2.json keys width x height | filename",
+    "off": "land_frac < 0.01",
+    "near": "0.01 <= land_frac <= 0.60",
+    "land_heavy": "land_frac > 0.60 (excluded from near/off figures)",
+    "heatmap_definition": "Gaussian splat of saved detections score>=0.3; sigma=max(10 px, 0.32*longest box side); not network attention",
+    "spatial_bins": 30
+  },
+  "outputs": [
+    {
+      "path": "fig18_real_sar_sota_clean.png",
+      "sha256": "394df56a9be26fedee630216c01a46c518fbb9957a0de3d339876471df8452d2",
+      "bytes": 5694255
+    },
+    {
+      "path": "fig18_real_sar_sota_clean.pdf",
+      "sha256": "ece46bc31900d505a619a72fb9a5161188cb27c4275577d24f053a19999293b3",
+      "bytes": 978716
+    },
+    {
+      "path": "fig19_real_sar_sota_injected.png",
+      "sha256": "d32bbd43d62d8acf59e600d35970142ffa4ec37ebed66b0fc923bbb8703ea4b3",
+      "bytes": 5712645
+    },
+    {
+      "path": "fig19_real_sar_sota_injected.pdf",
+      "sha256": "956b3438e663fcd41e057407009abe79dc4609b6bb95cc34173dabca97511e5e",
+      "bytes": 975119
+    },
+    {
+      "path": "fig20_sota_detection_heatmaps.png",
+      "sha256": "7ade7d7f4708925ffe545da6f78c13482ae241c6a51fee2f3dba7953d06e3e3d",
+      "bytes": 6488589
+    },
+    {
+      "path": "fig20_sota_detection_heatmaps.pdf",
+      "sha256": "2fbb4e87d7fc9dc91aa84731ad63ed1389176a42abe02678511a5bf81d13f256",
+      "bytes": 2062875
+    },
+    {
+      "path": "fig21_sota_regional_performance_heatmaps.png",
+      "sha256": "68c4bc5e0bd6a3db03f442fa4bf3ff74f2476f37b496c1f659f40c76afdcbd4a",
+      "bytes": 578347
+    },
+    {
+      "path": "fig21_sota_regional_performance_heatmaps.pdf",
+      "sha256": "dbc935e838dca4dadf5b44c5e2b6708fead73f85d2d71238578a07ed3baab309",
+      "bytes": 65360
+    },
+    {
+      "path": "fig22_sota_spatial_fp_heatmaps.png",
+      "sha256": "f77aa33e5bd54bda7287af0c07548cfb86bf15ba5ff6c01faf4307871c64e90d",
+      "bytes": 316065
+    },
+    {
+      "path": "fig22_sota_spatial_fp_heatmaps.pdf",
+      "sha256": "4435aa9c9b6590a9819b0c1f5e7d0eb29883474d7d8698396551ef3bb26b9d5a",
+      "bytes": 68275
+    }
+  ],
+  "data": [
+    {
+      "path": "fig18_19_sota_representative_cases.csv",
+      "sha256": "32e1b2cd77ea3680563ee1a6f301a1d2e0d38dfab953724201981182a3c22969",
+      "bytes": 8945
+    },
+    {
+      "path": "fig20_sota_heatmap_panels.csv",
+      "sha256": "890d6d3c5d1af022041add1fa2ddb6659eb90ba0ee903add800c2b614d037a49",
+      "bytes": 1529
+    },
+    {
+      "path": "fig21_sota_regional_metrics.csv",
+      "sha256": "0651ba435062de64caa95b739042a73ae2f3bb7c78feb1c6da58411322298b69",
+      "bytes": 7297
+    },
+    {
+      "path": "fig22_sota_spatial_fp_summary.csv",
+      "sha256": "738b6f78c7f19a3c00efe7f6891bc16602a235d3d0fe688f1f2e2ef8cce54284",
+      "bytes": 945
+    }
+  ],
+  "sources": [
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\sota_comparison.csv",
+      "sha256": "3da684df21b6ab06c07e48c51bb4affb3bd07516d4b6d890f0be5656a63a227b",
+      "bytes": 1562
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\fppi\\land_cache_v2.json",
+      "sha256": "304b57e5bc7d4275fdcda286a316d06c936a01a97f3268e7276a74b7c3520cec",
+      "bytes": 11441
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\ghost_evalset\\ssdd_clean\\_annotations.coco.json",
+      "sha256": "4871bb0a716c75f8b3f3fc79f39ad93dbd5ed21a5cff3c1e6852ef3ed3144706",
+      "bytes": 23004
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\ghost_evalset\\ssdd_inj\\_annotations.coco.json",
+      "sha256": "4871bb0a716c75f8b3f3fc79f39ad93dbd5ed21a5cff3c1e6852ef3ed3144706",
+      "bytes": 23004
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\ghost_evalset\\ssdd_inj\\artefacts.json",
+      "sha256": "297f8601a7f10cdedbf7ad54943a52305f6fd6a67baaf6e00c7e7f1741680ffe",
+      "bytes": 9387
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\ghost_evalset\\hrs200_clean\\_annotations.coco.json",
+      "sha256": "e0f8663e7173b3dec409fd5671cf63980fcfb27346e5ae1a44a75ad80a845fc3",
+      "bytes": 86891
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\ghost_evalset\\hrs200_inj\\_annotations.coco.json",
+      "sha256": "e0f8663e7173b3dec409fd5671cf63980fcfb27346e5ae1a44a75ad80a845fc3",
+      "bytes": 86891
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\ghost_evalset\\hrs200_inj\\artefacts.json",
+      "sha256": "b0b2cfe1b5366596b062edbd5bc94a36b5cae1473b559f1b113a8618e9f87d1b",
+      "bytes": 31342
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\remote_artifacts\\eval_acm\\base_ssdd_clean\\coco_results_test_nosuppress.json",
+      "sha256": "5ce05457a2b00ea2e88db3f8b7791e906e3b1028e41156e5f7ac480dfce856f6",
+      "bytes": 2114870
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\remote_artifacts\\eval_acm\\base_ssdd_inj\\coco_results_test_nosuppress.json",
+      "sha256": "35023b1611914c6ed9061f9bc670f7ae322b2ae5f5cd009775ced431302ac903",
+      "bytes": 2114915
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\remote_artifacts\\eval_acm\\base_hrs_clean\\coco_results_test_nosuppress.json",
+      "sha256": "f7bad61beae754ef49259ea9c223f8fd7e6df52547b3fb92516f4991cb0436f4",
+      "bytes": 9171112
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\remote_artifacts\\eval_acm\\base_hrs_inj\\coco_results_test_nosuppress.json",
+      "sha256": "3b7c4f68439c3dd3a4b45abef3945ba465f19df15896fbd3e0bb4f01e3b99332",
+      "bytes": 9177251
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\remote_artifacts\\eval_acm\\acm_ssdd_clean\\coco_results_test.json",
+      "sha256": "bace17473d09f2c1c97360a20f7bfb23749f7ba7307ec53da3c2cd1476ad7b5a",
+      "bytes": 2111503
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\remote_artifacts\\eval_acm\\acm_ssdd_inj\\coco_results_test.json",
+      "sha256": "28917f2ce4974f1e62c426649ea365efe20a7268893d7f34be118fbd7d809593",
+      "bytes": 2113115
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\remote_artifacts\\eval_acm\\acm_hrs_clean\\coco_results_test.json",
+      "sha256": "d161725c0ef41dd4b47904f4098b813755b35519d26b41ced3e45e6ff132ebb0",
+      "bytes": 9152710
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\remote_artifacts\\eval_acm\\acm_hrs_inj\\coco_results_test.json",
+      "sha256": "54f11588f25170d2d578cbd3e3ca9a5d1884c09ecd2b1eff071509a5f8405fc1",
+      "bytes": 9158166
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo11n_s13\\eval\\coco_results_test.json",
+      "sha256": "9cb3ce24809673b5d76e8b7a56a284217e6d3dd22d5dfa1f66c2b7c89282309f",
+      "bytes": 108078
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo11n_s13\\eval\\coco_results_ssdd_injected.json",
+      "sha256": "6a2e4a686a07d75616a3a7c0932b47cb8c823a3fe8d006080f129e93cd9a1edc",
+      "bytes": 137731
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo11n_s13\\eval\\coco_results_hrsid200_clean.json",
+      "sha256": "6d62852ad53cda327eb22fc0b9e75aac3f0e3bb54b687e46aac22a1cfa96ad76",
+      "bytes": 184502
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo11n_s13\\eval\\coco_results_hrsid200_injected.json",
+      "sha256": "48d4012ce812b69bac94d6cdbce72b2088f34d2d13e38ccbdd1587f81ae0f869",
+      "bytes": 224869
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolov8s_s13\\eval\\coco_results_test.json",
+      "sha256": "5f654859793e01c89910449663e26dac350b7261f549f48a93af3619bb124b91",
+      "bytes": 82880
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolov8s_s13\\eval\\coco_results_ssdd_injected.json",
+      "sha256": "492fcf576ffea0a99a80fbfb2565f5cbd151fb653ea864d11dfcf9efa3bb22c7",
+      "bytes": 110943
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolov8s_s13\\eval\\coco_results_hrsid200_clean.json",
+      "sha256": "9ef90c006fff6c0d137568b20a88657da59dabb3de8e33813fa0a45a69158c49",
+      "bytes": 204885
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolov8s_s13\\eval\\coco_results_hrsid200_injected.json",
+      "sha256": "5b8d90edfdba90a1dfc0c1e31957deb458ddef6fd9333860cb2e32f4c4420182",
+      "bytes": 245605
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo11s_s13\\eval\\coco_results_test.json",
+      "sha256": "e0df68b5f260ddca0132ae9a85b246d2740e0e4774b04c2e39ccf65fda325d60",
+      "bytes": 97267
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo11s_s13\\eval\\coco_results_ssdd_injected.json",
+      "sha256": "a9cff5439a5610b192852adb8396fb674becabf86860e706c9a591cb007fafe2",
+      "bytes": 126161
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo11s_s13\\eval\\coco_results_hrsid200_clean.json",
+      "sha256": "c306ae92941aa2dacef39843af7ee8b5f0ca1fdce2ed7b77e01fdfb00fd36eef",
+      "bytes": 221465
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo11s_s13\\eval\\coco_results_hrsid200_injected.json",
+      "sha256": "54262c7cb6f1b2e6b8c797717cac9a7854efb34a6bbda70076dcaf9b18840dd0",
+      "bytes": 244126
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo26s_s13\\eval\\coco_results_test.json",
+      "sha256": "5993198c1794b6ea7851e7068b145a921ce166b64faf1537beccb3c22e01b735",
+      "bytes": 114194
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo26s_s13\\eval\\coco_results_ssdd_injected.json",
+      "sha256": "ed1b885ecb9de7fcacd95115996f955801bbde3465aa95ca79f9e2b7a5bfa33e",
+      "bytes": 147831
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo26s_s13\\eval\\coco_results_hrsid200_clean.json",
+      "sha256": "73e6f0cb74a734852555c6f8361bda3025c715ba634149125834bcb2a43621ef",
+      "bytes": 384089
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo26s_s13\\eval\\coco_results_hrsid200_injected.json",
+      "sha256": "8e9ca6a71e41a3db5808e33dfae4d529df4c8c469a3ccd06bd1ab712695d935b",
+      "bytes": 432180
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo12s_s13\\eval\\coco_results_test.json",
+      "sha256": "c0ab0e9def794bef2519d65dea30f17f13275fc7d7a3cfb860039cf822d109a9",
+      "bytes": 210696
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo12s_s13\\eval\\coco_results_ssdd_injected.json",
+      "sha256": "b215ad73b80e0c81bfced246d7dc99982bed6a4ff1ffbb28e17993a5f4368aa7",
+      "bytes": 235076
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo12s_s13\\eval\\coco_results_hrsid200_clean.json",
+      "sha256": "c09c4044261607a0fcb96d9682f5d885ab397e4fd6ef3746c44983ad97f5e0a5",
+      "bytes": 327435
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolo12s_s13\\eval\\coco_results_hrsid200_injected.json",
+      "sha256": "8f158328c2d7727b29228e40942b1f9308fd8a0690c10881e987dbe5068bcfa5",
+      "bytes": 374475
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolov13s_s13\\eval\\coco_results_test.json",
+      "sha256": "4f11497ab6a14cd536db7e196e70b73323ed8ee93a5efe54b6d03d500d291021",
+      "bytes": 104629
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolov13s_s13\\eval\\coco_results_ssdd_injected.json",
+      "sha256": "603afbe16d375e3b9eb3110dce7849bc6ee702a5905757261cfd2ef9d36d4d24",
+      "bytes": 120535
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolov13s_s13\\eval\\coco_results_hrsid200_clean.json",
+      "sha256": "765768c52ab338444c0207654d1b9236bd48cfbbd22caea8fde3d5a8f4979f1a",
+      "bytes": 196109
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\yolov13s_s13\\eval\\coco_results_hrsid200_injected.json",
+      "sha256": "7bc24f27880c25cdd4299a4ca234be6733b534ae2fe2564ab3bdb8457e3fcad5",
+      "bytes": 247070
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\rtdetr_l_s13\\eval_full\\coco_results_test.json",
+      "sha256": "86b2f2adafd1d005700a362bf129694114f60d55ae622f4d83ebf60d87ab78d7",
+      "bytes": 1343928
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\rtdetr_l_s13\\eval_full\\coco_results_ssdd_injected.json",
+      "sha256": "751ffbf074bea09b634e29949a3ab38dda08dd263e3023cd2733dbf2aa3a6f2a",
+      "bytes": 1343869
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\rtdetr_l_s13\\eval_full\\coco_results_hrsid200_clean.json",
+      "sha256": "c6816d46db05e271a43ba471225da796a740266754d53e3cb566916c97712466",
+      "bytes": 5962167
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\rtdetr_l_s13\\eval_full\\coco_results_hrsid200_injected.json",
+      "sha256": "45a4c5125194da5c1e54fa8296b0c89aca9265c95adaadb8562da612bc9dfd09",
+      "bytes": 5963439
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\dfine_s_s13\\eval\\coco_results_test.json",
+      "sha256": "d5af6c91a26046382bca7cf473dba1fb01d97a4e6a6bf489972938d0da120d76",
+      "bytes": 1266212
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\dfine_s_s13\\eval\\coco_results_ssdd_injected.json",
+      "sha256": "4cccc320df88b75400e96ef65759a19632b3d4617c280d904bd061e3ffa75919",
+      "bytes": 1267839
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\dfine_s_s13\\eval\\coco_results_hrsid200_clean.json",
+      "sha256": "0e9e0c648b2485a162fe85676a757af0b0717c47021ef1e7403fa069bfb823af",
+      "bytes": 4168583
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\dfine_s_s13\\eval\\coco_results_hrsid200_injected.json",
+      "sha256": "e9f671d9e5c8c35eac455c891df278f1b9ef725aabb296f5bebcbf425a34919c",
+      "bytes": 4316501
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\rtdetr_l_s13_512\\eval\\coco_results_test.json",
+      "sha256": "0f61ffe43a47b2aa4d8f2503fc5286edaaaff79ff25797abe5d4aac76cab72a5",
+      "bytes": 1343858
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\rtdetr_l_s13_512\\eval\\coco_results_ssdd_injected.json",
+      "sha256": "db1f0133f75b0570ddb60c6c522d2f678f9c0cadc6e2d419a58fcf3b510d6d67",
+      "bytes": 1344409
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\rtdetr_l_s13_512\\eval\\coco_results_hrsid200_clean.json",
+      "sha256": "e0c16a423fb617ea9d5e13060c6c154b57b6429146548cef5546c65d4a86dc07",
+      "bytes": 5974173
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\rtdetr_l_s13_512\\eval\\coco_results_hrsid200_injected.json",
+      "sha256": "90f16ae9f48d5bc1dd9176e5e54e8b268dc93bd5855e841d5378692784b0a271",
+      "bytes": 5974445
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\ghost_evalset\\ssdd_clean\\001039.jpg",
+      "sha256": "6b929913914b22d5c29e149eb18224f389803ba0881f703cbd831384d1e0b9b7",
+      "bytes": 79186
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\ghost_evalset\\ssdd_inj\\001039.jpg",
+      "sha256": "279911095636c37087a257fd1bbf4a08ce8d0167405ecd27b52286657c0d5559",
+      "bytes": 79877
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\ghost_evalset\\ssdd_clean\\000299.jpg",
+      "sha256": "6c328be04ec876f8fe2bcf286cdf5ba46448893b93713d1aaa7022e12c68ed58",
+      "bytes": 97281
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\ghost_evalset\\ssdd_inj\\000299.jpg",
+      "sha256": "c5748c3b647a27bab8d383d0508cecb28d97ca8449bf6f1f6f6e324981444e82",
+      "bytes": 100123
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\ghost_evalset\\hrs200_clean\\P0008_1200_2000_8400_9200.jpg",
+      "sha256": "600359e22cbfbb630831bc543ee5f04f30b49e3e1fd9354539558acff4041de5",
+      "bytes": 290101
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\ghost_evalset\\hrs200_inj\\P0008_1200_2000_8400_9200.jpg",
+      "sha256": "f5fe350235875d3a86c4e64c3e2b2ebad42295633b8a1012f9821179ce9e6374",
+      "bytes": 310774
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\ghost_evalset\\hrs200_clean\\P0005_4760_5560_6600_7400.jpg",
+      "sha256": "5637859b2b6944121be6d8492498b35a329e79f9d0635f8ed7a6a61ed71d4f6f",
+      "bytes": 257511
+    },
+    {
+      "path": "D:\\3-dinghuibianyuan\\code\\runs\\ghost_evalset\\hrs200_inj\\P0005_4760_5560_6600_7400.jpg",
+      "sha256": "b671df83688ffe4f95813ec16a1d467d3df5dc3e71c02c39f15bbd76457d41ba",
+      "bytes": 265371
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+[
+  {
+    "dataset": "SSDD",
+    "file": "001159.jpg",
+    "condition": "controlled_injection",
+    "n_gt": 10,
+    "n_artefacts": 9,
+    "host": {
+      "n_reported": 19,
+      "n_physical": 10,
+      "n_fp": 9
+    },
+    "selected_query": {
+      "query_index": 10,
+      "box": [
+        137.86973571777344,
+        254.87286376953125,
+        147.13868713378906,
+        273.6181335449219
+      ],
+      "raw": 0.4459180533885956,
+      "pv": 0.36161635327317443,
+      "p_art": 0.18905200064182281,
+      "artefact_index": 7,
+      "artefact_iou": 0.4279575027030446,
+      "gt_iou": 0.31957117655472206
+    },
+    "roi_xyxy": [
+      61,
+      179,
+      231,
+      349
+    ],
+    "n_heat_queries": 7,
+    "artefact_overlap_queries": [
+      {
+        "dataset": "SSDD",
+        "file": "001159.jpg",
+        "query_index": 10,
+        "raw_score": 0.4459180533885956,
+        "pv_score": 0.36161635327317443,
+        "p_art": 0.18905200064182281,
+        "artefact_index": 7,
+        "artefact_iou": 0.4279575027030446,
+        "gt_iou": 0.31957117655472206,
+        "box_xyxy": [
+          137.86973571777344,
+          254.87286376953125,
+          147.13868713378906,
+          273.6181335449219
+        ]
+      }
+    ]
+  },
+  {
+    "dataset": "HRSID",
+    "file": "P0058_2400_3200_3600_4400.jpg",
+    "condition": "controlled_injection",
+    "n_gt": 1,
+    "n_artefacts": 1,
+    "host": {
+      "n_reported": 2,
+      "n_physical": 1,
+      "n_fp": 1
+    },
+    "selected_query": {
+      "query_index": 1,
+      "box": [
+        468.1144104003906,
+        226.07777404785156,
+        516.5584106445312,
+        251.5908966064453
+      ],
+      "raw": 0.133634552359581,
+      "pv": 0.0685972524372751,
+      "p_art": 0.486680269241333,
+      "artefact_index": 0,
+      "artefact_iou": 0.8008752065709412,
+      "gt_iou": 0.0
+    },
+    "roi_xyxy": [
+      406,
+      153,
+      576,
+      323
+    ],
+    "n_heat_queries": 1,
+    "artefact_overlap_queries": [
+      {
+        "dataset": "HRSID",
+        "file": "P0058_2400_3200_3600_4400.jpg",
+        "query_index": 1,
+        "raw_score": 0.133634552359581,
+        "pv_score": 0.0685972524372751,
+        "p_art": 0.486680269241333,
+        "artefact_index": 0,
+        "artefact_iou": 0.8008752065709412,
+        "gt_iou": 0.0,
+        "box_xyxy": [
+          468.1144104003906,
+          226.07777404785156,
+          516.5584106445312,
+          251.5908966064453
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+﻿configuration,test_map50_95,injected_fppi,clean_fppi,firing_percent
+Host reference,0.6207807327670457,2.0217,0.3913,13.61
+Injection only,0.6232738399722297,0.5652,0.413,4.73
+Role matching,0.6273867578574498,0.5652,0.3913,2.37
+SP-DETR-N (no PV),0.6401766074259355,0.413,0.3696,2.37
+SP-DETR-N (with PV),0.6368492460956117,0.413,0.3696,2.37

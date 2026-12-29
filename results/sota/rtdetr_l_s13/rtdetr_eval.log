@@ -1,0 +1,72 @@
+[rtdetr_l_s13] predicting ssdd_clean ...
+[rtdetr_l_s13] predicting ssdd_injected ...
+[rtdetr_l_s13] predicting hrsid200_clean ...
+[rtdetr_l_s13] predicting hrsid200_injected ...
+  [pred] coco_results_test.json: 13800 detections on 46 images
+  [pred] coco_results_ssdd_clean.json: 13800 detections on 46 images
+  [pred] coco_results_ssdd_injected.json: 13800 detections on 46 images
+  [pred] coco_results_hrsid200_clean.json: 60000 detections on 200 images
+  [pred] coco_results_hrsid200_injected.json: 60000 detections on 200 images
+loading annotations into memory...
+Done (t=0.00s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.00s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.05s).
+Accumulating evaluation results...
+DONE (t=0.01s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.650
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.943
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.757
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.563
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.740
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.654
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.211
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.652
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.707
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.631
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.799
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.673
+  $ C:\Users\<server-user>\Documents\code\.venv\Scripts\python.exe tools/fppi_eval.py --gt C:\Users\<server-user>\Documents\code\runs\ghost_evalset\ssdd_clean\_annotations.coco.json --dt C:\Users\<server-user>\Documents\code\runs\sota\rtdetr_l_s13\eval\coco_results_ssdd_clean.json --img_dir C:\Users\<server-user>\Documents\code\runs\ghost_evalset\ssdd_clean --out C:\Users\<server-user>\Documents\code\runs\sota\rtdetr_l_s13\eval\fppi\ssdd_clean --conf 0.3 --iou 0.5
+  $ C:\Users\<server-user>\Documents\code\.venv\Scripts\python.exe tools/fppi_eval.py --gt C:\Users\<server-user>\Documents\code\runs\ghost_evalset\ssdd_inj\_annotations.coco.json --dt C:\Users\<server-user>\Documents\code\runs\sota\rtdetr_l_s13\eval\coco_results_ssdd_injected.json --img_dir C:\Users\<server-user>\Documents\code\runs\ghost_evalset\ssdd_inj --out C:\Users\<server-user>\Documents\code\runs\sota\rtdetr_l_s13\eval\fppi\ssdd_injected --conf 0.3 --iou 0.5
+  $ C:\Users\<server-user>\Documents\code\.venv\Scripts\python.exe tools/fppi_eval.py --gt C:\Users\<server-user>\Documents\code\runs\ghost_evalset\hrs200_clean\_annotations.coco.json --dt C:\Users\<server-user>\Documents\code\runs\sota\rtdetr_l_s13\eval\coco_results_hrsid200_clean.json --img_dir C:\Users\<server-user>\Documents\code\runs\ghost_evalset\hrs200_clean --out C:\Users\<server-user>\Documents\code\runs\sota\rtdetr_l_s13\eval\fppi\hrsid200_clean --conf 0.3 --iou 0.5
+  $ C:\Users\<server-user>\Documents\code\.venv\Scripts\python.exe tools/fppi_eval.py --gt C:\Users\<server-user>\Documents\code\runs\ghost_evalset\hrs200_inj\_annotations.coco.json --dt C:\Users\<server-user>\Documents\code\runs\sota\rtdetr_l_s13\eval\coco_results_hrsid200_injected.json --img_dir C:\Users\<server-user>\Documents\code\runs\ghost_evalset\hrs200_inj --out C:\Users\<server-user>\Documents\code\runs\sota\rtdetr_l_s13\eval\fppi\hrsid200_injected --conf 0.3 --iou 0.5
+  $ C:\Users\<server-user>\Documents\code\.venv\Scripts\python.exe tools/ghost_attribution.py --gt C:\Users\<server-user>\Documents\code\runs\ghost_evalset\ssdd_inj\_annotations.coco.json --dt C:\Users\<server-user>\Documents\code\runs\sota\rtdetr_l_s13\eval\coco_results_ssdd_injected.json --dt_clean C:\Users\<server-user>\Documents\code\runs\sota\rtdetr_l_s13\eval\coco_results_ssdd_clean.json --arts C:\Users\<server-user>\Documents\code\runs\ghost_evalset\ssdd_inj\artefacts.json --out C:\Users\<server-user>\Documents\code\runs\sota\rtdetr_l_s13\eval\attr\ssdd_injected.json --conf 0.3 --gt_iou 0.5 --art_iou 0.3
+  $ C:\Users\<server-user>\Documents\code\.venv\Scripts\python.exe tools/ghost_attribution.py --gt C:\Users\<server-user>\Documents\code\runs\ghost_evalset\hrs200_inj\_annotations.coco.json --dt C:\Users\<server-user>\Documents\code\runs\sota\rtdetr_l_s13\eval\coco_results_hrsid200_injected.json --dt_clean C:\Users\<server-user>\Documents\code\runs\sota\rtdetr_l_s13\eval\coco_results_hrsid200_clean.json --arts C:\Users\<server-user>\Documents\code\runs\ghost_evalset\hrs200_inj\artefacts.json --out C:\Users\<server-user>\Documents\code\runs\sota\rtdetr_l_s13\eval\attr\hrsid200_injected.json --conf 0.3 --gt_iou 0.5 --art_iou 0.3
+{
+  "name": "rtdetr_l_s13",
+  "params_m": 32.808,
+  "weight_mb": 63.16,
+  "imgsz": 640,
+  "latency_ms_per_image_batch1": 19.88,
+  "ssdd_test": {
+    "mAP50_95": 0.6500674092551197,
+    "mAP50": 0.9434499419953838,
+    "mAP75": 0.7573908701553194,
+    "mAR": 0.7069767441860465
+  },
+  "fppi": {
+    "ssdd_clean": 0.8261,
+    "ssdd_injected": 3.1739,
+    "hrsid200_clean": 0.39,
+    "hrsid200_injected": 1.41
+  },
+  "firing": {
+    "ssdd_injected": {
+      "rate": 0.1538,
+      "fired": 26,
+      "total": 169
+    },
+    "hrsid200_injected": {
+      "rate": 0.1777,
+      "fired": 94,
+      "total": 529
+    }
+  }
+}
+[done] C:\Users\<server-user>\Documents\code\runs\sota\rtdetr_l_s13\eval\summary.json

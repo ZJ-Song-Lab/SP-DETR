@@ -1,0 +1,310 @@
+{
+  "SSDD": {
+    "clean": [
+      {
+        "dataset": "SSDD",
+        "file": "000729.jpg",
+        "n_gt": 7,
+        "host": {
+          "n_reported": 8,
+          "n_physical": 7,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 8,
+          "n_physical": 7,
+          "n_fp": 1
+        },
+        "score": 38.0
+      },
+      {
+        "dataset": "SSDD",
+        "file": "000749.jpg",
+        "n_gt": 5,
+        "host": {
+          "n_reported": 6,
+          "n_physical": 6,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 6,
+          "n_physical": 6,
+          "n_fp": 0
+        },
+        "score": 36.0
+      }
+    ],
+    "injection": [
+      {
+        "dataset": "SSDD",
+        "file": "001151.jpg",
+        "n_gt": 5,
+        "n_artefacts": 6,
+        "host_fired": [
+          0,
+          2,
+          3
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          2,
+          3
+        ],
+        "host": {
+          "n_reported": 14,
+          "n_physical": 5,
+          "n_fp": 9
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 112.0
+      },
+      {
+        "dataset": "SSDD",
+        "file": "001031.jpg",
+        "n_gt": 3,
+        "n_artefacts": 4,
+        "host_fired": [
+          0,
+          1
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1
+        ],
+        "host": {
+          "n_reported": 7,
+          "n_physical": 3,
+          "n_fp": 4
+        },
+        "sp": {
+          "n_reported": 3,
+          "n_physical": 3,
+          "n_fp": 0
+        },
+        "score": 70.8
+      }
+    ],
+    "heatmap": {
+      "dataset": "SSDD",
+      "file": "001159.jpg",
+      "n_gt": 10,
+      "n_artefacts": 9,
+      "n_art_queries": 1,
+      "best_query": {
+        "query_index": 10,
+        "box": [
+          137.86973571777344,
+          254.87286376953125,
+          147.13868713378906,
+          273.6181335449219
+        ],
+        "raw": 0.4459180533885956,
+        "pv": 0.36161635327317443,
+        "p_art": 0.18905200064182281,
+        "artefact_index": 7,
+        "artefact_iou": 0.4279575027030446,
+        "gt_iou": 0.31957117655472206
+      },
+      "score": 1.9281040012836457
+    },
+    "process": {
+      "dataset": "SSDD",
+      "file": "001031.jpg",
+      "n_gt": 3,
+      "n_artefacts": 4,
+      "kinds": [
+        "ghost_o1",
+        "sidelobe"
+      ],
+      "mean_artefact_change_8bit": 22.810710139318886,
+      "outside_artefact_change_8bit": 2.4796787480407763,
+      "artefact_to_outside_change_ratio": 6.555406918573272,
+      "score": 8.553375124597995
+    },
+    "ablation": [
+      {
+        "dataset": "SSDD",
+        "file": "000021.jpg",
+        "n_gt": 1,
+        "n_artefacts": 2,
+        "stats": {
+          "host": {
+            "n_reported": 1,
+            "n_physical": 0,
+            "n_fp": 1
+          },
+          "injonly": {
+            "n_reported": 1,
+            "n_physical": 0,
+            "n_fp": 1
+          },
+          "nopv": {
+            "n_reported": 1,
+            "n_physical": 1,
+            "n_fp": 0
+          },
+          "full_raw": {
+            "n_reported": 1,
+            "n_physical": 1,
+            "n_fp": 0
+          }
+        },
+        "fired": {
+          "host": [
+            0,
+            1
+          ],
+          "injonly": [
+            0,
+            1
+          ],
+          "nopv": [],
+          "full_raw": []
+        },
+        "injonly_to_nopv_firing_reduction": 2,
+        "score": 86.7
+      }
+    ]
+  },
+  "HRSID": {
+    "clean": [
+      {
+        "dataset": "HRSID",
+        "file": "P0017_600_1400_8400_9200.jpg",
+        "n_gt": 8,
+        "host": {
+          "n_reported": 9,
+          "n_physical": 8,
+          "n_fp": 1
+        },
+        "sp": {
+          "n_reported": 8,
+          "n_physical": 7,
+          "n_fp": 1
+        },
+        "score": 38.2
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0008_1200_2000_8400_9200.jpg",
+        "n_gt": 6,
+        "host": {
+          "n_reported": 6,
+          "n_physical": 6,
+          "n_fp": 0
+        },
+        "sp": {
+          "n_reported": 6,
+          "n_physical": 6,
+          "n_fp": 0
+        },
+        "score": 35.7
+      }
+    ],
+    "injection": [
+      {
+        "dataset": "HRSID",
+        "file": "P0081_1800_2600_3600_4400.jpg",
+        "n_gt": 4,
+        "n_artefacts": 4,
+        "host_fired": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "host": {
+          "n_reported": 12,
+          "n_physical": 4,
+          "n_fp": 8
+        },
+        "sp": {
+          "n_reported": 4,
+          "n_physical": 4,
+          "n_fp": 0
+        },
+        "score": 146.4
+      },
+      {
+        "dataset": "HRSID",
+        "file": "P0065_1200_2000_5400_6200.jpg",
+        "n_gt": 5,
+        "n_artefacts": 7,
+        "host_fired": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "sp_fired": [],
+        "resolved": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "host": {
+          "n_reported": 10,
+          "n_physical": 5,
+          "n_fp": 5
+        },
+        "sp": {
+          "n_reported": 5,
+          "n_physical": 5,
+          "n_fp": 0
+        },
+        "score": 137.0
+      }
+    ],
+    "heatmap": {
+      "dataset": "HRSID",
+      "file": "P0058_2400_3200_3600_4400.jpg",
+      "n_gt": 1,
+      "n_artefacts": 1,
+      "n_art_queries": 1,
+      "best_query": {
+        "query_index": 1,
+        "box": [
+          468.1144104003906,
+          226.07777404785156,
+          516.5584106445312,
+          251.5908966064453
+        ],
+        "raw": 0.133634552359581,
+        "pv": 0.0685972524372751,
+        "p_art": 0.486680269241333,
+        "artefact_index": 0,
+        "artefact_iou": 0.8008752065709412,
+        "gt_iou": 0.0
+      },
+      "score": 1.691533300280571
+    },
+    "process": {
+      "dataset": "HRSID",
+      "file": "P0112_1800_2600_9000_9800.jpg",
+      "n_gt": 1,
+      "n_artefacts": 3,
+      "kinds": [
+        "ghost_o1",
+        "sidelobe"
+      ],
+      "mean_artefact_change_8bit": 23.086543920970154,
+      "outside_artefact_change_8bit": 1.313801876166697,
+      "artefact_to_outside_change_ratio": 9.977753133824017,
+      "score": 10.136079447711145
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "yolo26s_s13",
+  "weights": "weights\\sota\\yolo26s.pt",
+  "params": 10009784,
+  "protocol": {
+    "epochs": 100,
+    "patience": 25,
+    "imgsz": 640,
+    "batch": 8,
+    "seed": 13,
+    "data": "D:\\3-dinghuibianyuan\\code\\dataset_ssdd_yolo\\data.yaml",
+    "optimizer": "auto (Ultralytics official defaults)"
+  }
+}

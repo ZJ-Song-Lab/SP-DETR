@@ -1,0 +1,28 @@
+# Python caches / environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local secrets and server configuration (never commit real credentials)
+server_config.json
+code/server_config.json
+
+# Raw datasets, weights and bulk predictions (not redistributed)
+code/dataset_*/
+code/weights/
+code/runs/
+code/remote_artifacts/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# OS / editor
+.DS_Store
+Thumbs.db

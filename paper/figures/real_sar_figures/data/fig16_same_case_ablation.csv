@@ -1,0 +1,5 @@
+﻿file,method,detections,physical_overlaps,fp,fired_artefacts,total_artefacts
+000021.jpg,host,1,0,1,2,2
+000021.jpg,injonly,1,0,1,2,2
+000021.jpg,nopv,1,1,0,0,2
+000021.jpg,full_raw,1,1,0,0,2

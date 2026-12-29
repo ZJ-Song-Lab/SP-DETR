@@ -1,0 +1,17 @@
+﻿dataset,region,condition,method,n_images,n_fp,fppi,fired,firing_pct,grid_bins
+HRSID,near-shore,clean,RT-DETR-l,80,56,0.7,0,0.0,30
+HRSID,near-shore,inj,RT-DETR-l,80,197,2.4625,60,14.56,30
+HRSID,offshore,clean,RT-DETR-l,114,18,0.1579,0,0.0,30
+HRSID,offshore,inj,RT-DETR-l,114,80,0.7018,33,35.87,30
+HRSID,near-shore,clean,D-FINE-S,80,71,0.8875,0,0.0,30
+HRSID,near-shore,inj,D-FINE-S,80,208,2.6,66,16.02,30
+HRSID,offshore,clean,D-FINE-S,114,9,0.0789,0,0.0,30
+HRSID,offshore,inj,D-FINE-S,114,81,0.7105,45,48.91,30
+HRSID,near-shore,clean,Host,80,21,0.2625,0,0.0,30
+HRSID,near-shore,inj,Host,80,147,1.8375,57,13.83,30
+HRSID,offshore,clean,Host,114,11,0.0965,0,0.0,30
+HRSID,offshore,inj,Host,114,81,0.7105,43,46.74,30
+HRSID,near-shore,clean,SP-DETR-N,80,17,0.2125,0,0.0,30
+HRSID,near-shore,inj,SP-DETR-N,80,18,0.225,5,1.21,30
+HRSID,offshore,clean,SP-DETR-N,114,11,0.0965,0,0.0,30
+HRSID,offshore,inj,SP-DETR-N,114,19,0.1667,6,6.52,30

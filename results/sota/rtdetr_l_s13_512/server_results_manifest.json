@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-24T20:55:32",
+  "source_host": "<server-user>@<server-ip> (RTX 3080 Ti 12GB)",
+  "remote_root": "C:/Users/<server-user>/Documents/code/runs/sota/rtdetr_l_s13_512",
+  "local_root": "D:\\3-dinghuibianyuan\\code\\runs\\sota\\rtdetr_l_s13_512",
+  "note": "RT-DETR-l imgsz=512 seed13 training/eval artefacts copied from server; best.pt remains on server.",
+  "n_files": 19,
+  "total_bytes": 16028876,
+  "files": [
+    {
+      "path": "args.yaml",
+      "bytes": 1893,
+      "sha256": "290a74443d5c57280c1b6072e1059e13b3bbcd057bca4c553875c1b9d8426997"
+    },
+    {
+      "path": "eval/attr/hrsid200_injected.json",
+      "bytes": 818,
+      "sha256": "fdc8bc126cf0b3d5f2472e8c6aede246ab2921f1396e4e0bffaed72f47a15a4e"
+    },
+    {
+      "path": "eval/attr/ssdd_injected.json",
+      "bytes": 809,
+      "sha256": "ced4484613418ae2d5368c2559d4fa81a0481a5c008c9f7e64e7c4a99d4bd66f"
+    },
+    {
+      "path": "eval/coco_results_hrsid200_clean.json",
+      "bytes": 5974173,
+      "sha256": "e0c16a423fb617ea9d5e13060c6c154b57b6429146548cef5546c65d4a86dc07"
+    },
+    {
+      "path": "eval/coco_results_hrsid200_injected.json",
+      "bytes": 5974445,
+      "sha256": "90f16ae9f48d5bc1dd9176e5e54e8b268dc93bd5855e841d5378692784b0a271"
+    },
+    {
+      "path": "eval/coco_results_ssdd_clean.json",
+      "bytes": 1343858,
+      "sha256": "0f61ffe43a47b2aa4d8f2503fc5286edaaaff79ff25797abe5d4aac76cab72a5"
+    },
+    {
+      "path": "eval/coco_results_ssdd_injected.json",
+      "bytes": 1344409,
+      "sha256": "db1f0133f75b0570ddb60c6c522d2f678f9c0cadc6e2d419a58fcf3b510d6d67"
+    },
+    {
+      "path": "eval/coco_results_test.json",
+      "bytes": 1343858,
+      "sha256": "0f61ffe43a47b2aa4d8f2503fc5286edaaaff79ff25797abe5d4aac76cab72a5"
+    },
+    {
+      "path": "eval/fppi/hrsid200_clean/per_image.csv",
+      "bytes": 10437,
+      "sha256": "2985fbc551d2bec135e084cb2454c82b0d3bdc8731b8ae6492c8d7aca81c2fc8"
+    },
+    {
+      "path": "eval/fppi/hrsid200_clean/summary.json",
+      "bytes": 665,
+      "sha256": "e86e82b64e77b617a65a9f2e7ce2cb44978fd3d6de9bb825d15e0c1327d80dbb"
+    },
+    {
+      "path": "eval/fppi/hrsid200_injected/per_image.csv",
+      "bytes": 10449,
+      "sha256": "a607c0a9b0a63ac33e8ef484245330e8bfd67c05d108cf609d16d01001990b9b"
+    },
+    {
+      "path": "eval/fppi/hrsid200_injected/summary.json",
+      "bytes": 660,
+      "sha256": "9dc003174cfa34b83892882d7c21e21f5a31fb5476b81a18c790bfa4f7dac5f9"
+    },
+    {
+      "path": "eval/fppi/ssdd_clean/per_image.csv",
+      "bytes": 1569,
+      "sha256": "9167a1e8544fd6840f77582b9e861c015a631e515639576416ddd5a7ac5fd04b"
+    },
+    {
+      "path": "eval/fppi/ssdd_clean/summary.json",
+      "bytes": 648,
+      "sha256": "a68ddae0f612da698e9f0d7d0cbbef4d4f7efbbaf9969fbd38c3b4d1cf766cbf"
+    },
+    {
+      "path": "eval/fppi/ssdd_injected/per_image.csv",
+      "bytes": 1580,
+      "sha256": "a00036b654b6681000275c29159b606b94b2d6a5188b398170a279e8deab024c"
+    },
+    {
+      "path": "eval/fppi/ssdd_injected/summary.json",
+      "bytes": 652,
+      "sha256": "b4af0e9028f8daa2764a7b73b4707460225e987ac0a74c7064f1716d576ae9ea"
+    },
+    {
+      "path": "eval/summary.json",
+      "bytes": 6117,
+      "sha256": "227fa4c5e602a651b0a4cb697d27515f4dee21ec89946c4019e8524650c482c4"
+    },
+    {
+      "path": "results.csv",
+      "bytes": 11477,
+      "sha256": "97347e2eb1d38fcfa20cbe4383d841f472d5e101b755a47b417e4e4496036255"
+    },
+    {
+      "path": "run_config.json",
+      "bytes": 359,
+      "sha256": "bf2cf2e1530e6e70985d6b93b76558d3a7f4f4b520504de31a8a108741973061"
+    }
+  ]
+}

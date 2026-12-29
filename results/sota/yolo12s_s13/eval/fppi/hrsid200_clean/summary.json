@@ -1,0 +1,36 @@
+{
+  "conf": 0.3,
+  "iou_thresh": 0.5,
+  "n_images": 200,
+  "gt_recall_proxy": 0.5123,
+  "subsets": {
+    "all": {
+      "n_images": 200,
+      "dets_per_img": 1.945,
+      "FPPI": 0.32,
+      "n_det": 389,
+      "n_fp": 64
+    },
+    "near": {
+      "n_images": 80,
+      "dets_per_img": 2.6,
+      "FPPI": 0.4625,
+      "n_det": 208,
+      "n_fp": 37
+    },
+    "off": {
+      "n_images": 114,
+      "dets_per_img": 1.518,
+      "FPPI": 0.2105,
+      "n_det": 173,
+      "n_fp": 24
+    },
+    "land_heavy": {
+      "n_images": 6,
+      "dets_per_img": 1.333,
+      "FPPI": 0.5,
+      "n_det": 8,
+      "n_fp": 3
+    }
+  }
+}

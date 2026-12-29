@@ -1,0 +1,265 @@
+{
+  "name": "dfine_s_s13",
+  "weights": "C:\\Users\\<server-user>\\Documents\\code\\runs\\sota\\dfine_s_s13\\best_stg1.pth",
+  "params": 10220441,
+  "params_m": 10.22,
+  "imgsz": 640,
+  "latency_ms_per_image_batch1": 27.6,
+  "device": "NVIDIA GeForce RTX 3080 Ti",
+  "ssdd_test": {
+    "mAP50_95": 0.6785234609098748,
+    "mAP50": 0.9676392040390523,
+    "mAP75": 0.7472045753529506,
+    "mAR": 0.7424418604651163
+  },
+  "fppi": {
+    "ssdd_clean": 0.9565,
+    "ssdd_injected": 3.2391,
+    "hrsid200_clean": 0.445,
+    "hrsid200_injected": 1.49
+  },
+  "firing": {
+    "ssdd_injected": {
+      "rate": 0.1834,
+      "fired": 31,
+      "total": 169
+    },
+    "hrsid200_injected": {
+      "rate": 0.2117,
+      "fired": 112,
+      "total": 529
+    }
+  },
+  "fppi_detail": {
+    "ssdd_clean": {
+      "conf": 0.3,
+      "iou_thresh": 0.5,
+      "n_images": 46,
+      "gt_recall_proxy": 0.9884,
+      "subsets": {
+        "all": {
+          "n_images": 46,
+          "dets_per_img": 4.913,
+          "FPPI": 0.9565,
+          "n_det": 226,
+          "n_fp": 44
+        },
+        "near": {
+          "n_images": 42,
+          "dets_per_img": 5.238,
+          "FPPI": 1.0476,
+          "n_det": 220,
+          "n_fp": 44
+        },
+        "off": {
+          "n_images": 1,
+          "dets_per_img": 2.0,
+          "FPPI": 0.0,
+          "n_det": 2,
+          "n_fp": 0
+        },
+        "land_heavy": {
+          "n_images": 3,
+          "dets_per_img": 1.333,
+          "FPPI": 0.0,
+          "n_det": 4,
+          "n_fp": 0
+        }
+      }
+    },
+    "ssdd_injected": {
+      "conf": 0.3,
+      "iou_thresh": 0.5,
+      "n_images": 46,
+      "gt_recall_proxy": 0.9419,
+      "subsets": {
+        "all": {
+          "n_images": 46,
+          "dets_per_img": 7.043,
+          "FPPI": 3.2391,
+          "n_det": 324,
+          "n_fp": 149
+        },
+        "near": {
+          "n_images": 42,
+          "dets_per_img": 7.524,
+          "FPPI": 3.5,
+          "n_det": 316,
+          "n_fp": 147
+        },
+        "off": {
+          "n_images": 1,
+          "dets_per_img": 4.0,
+          "FPPI": 2.0,
+          "n_det": 4,
+          "n_fp": 2
+        },
+        "land_heavy": {
+          "n_images": 3,
+          "dets_per_img": 1.333,
+          "FPPI": 0.0,
+          "n_det": 4,
+          "n_fp": 0
+        }
+      }
+    },
+    "hrsid200_clean": {
+      "conf": 0.3,
+      "iou_thresh": 0.5,
+      "n_images": 200,
+      "gt_recall_proxy": 0.581,
+      "subsets": {
+        "all": {
+          "n_images": 200,
+          "dets_per_img": 2.24,
+          "FPPI": 0.445,
+          "n_det": 448,
+          "n_fp": 89
+        },
+        "near": {
+          "n_images": 80,
+          "dets_per_img": 3.4,
+          "FPPI": 0.8875,
+          "n_det": 272,
+          "n_fp": 71
+        },
+        "off": {
+          "n_images": 114,
+          "dets_per_img": 1.386,
+          "FPPI": 0.0789,
+          "n_det": 158,
+          "n_fp": 9
+        },
+        "land_heavy": {
+          "n_images": 6,
+          "dets_per_img": 3.0,
+          "FPPI": 1.5,
+          "n_det": 18,
+          "n_fp": 9
+        }
+      }
+    },
+    "hrsid200_injected": {
+      "conf": 0.3,
+      "iou_thresh": 0.5,
+      "n_images": 200,
+      "gt_recall_proxy": 0.545,
+      "subsets": {
+        "all": {
+          "n_images": 200,
+          "dets_per_img": 3.175,
+          "FPPI": 1.49,
+          "n_det": 635,
+          "n_fp": 298
+        },
+        "near": {
+          "n_images": 80,
+          "dets_per_img": 4.862,
+          "FPPI": 2.6,
+          "n_det": 389,
+          "n_fp": 208
+        },
+        "off": {
+          "n_images": 114,
+          "dets_per_img": 2.026,
+          "FPPI": 0.7105,
+          "n_det": 231,
+          "n_fp": 81
+        },
+        "land_heavy": {
+          "n_images": 6,
+          "dets_per_img": 2.5,
+          "FPPI": 1.5,
+          "n_det": 15,
+          "n_fp": 9
+        }
+      }
+    }
+  },
+  "attr_detail": {
+    "ssdd_injected": {
+      "conf": 0.3,
+      "n_images": 46,
+      "n_artefacts_total": 169,
+      "ghost_firing_rate": {
+        "ghost": {
+          "fired": 0,
+          "total": 0,
+          "rate": 0.0
+        },
+        "sidelobe": {
+          "fired": 2,
+          "total": 88,
+          "rate": 0.0227
+        },
+        "ALL": {
+          "fired": 31,
+          "total": 169,
+          "rate": 0.1834
+        },
+        "ghost_o1": {
+          "fired": 28,
+          "total": 58,
+          "rate": 0.4828
+        },
+        "ghost_o2": {
+          "fired": 1,
+          "total": 23,
+          "rate": 0.0435
+        }
+      },
+      "FPPI_clean": 0.9565,
+      "FPPI_injected": 3.2391,
+      "FPPI_delta": 2.2826,
+      "n_fp_injected": 149,
+      "n_fp_on_artefact_iou": 31,
+      "n_fp_near_artefact_1.5x": 30,
+      "fp_artefact_frac": 0.4094,
+      "n_new_fp": 106,
+      "n_new_fp_attributed": 42,
+      "new_fp_attributed_frac": 0.3962
+    },
+    "hrsid200_injected": {
+      "conf": 0.3,
+      "n_images": 200,
+      "n_artefacts_total": 529,
+      "ghost_firing_rate": {
+        "ghost": {
+          "fired": 0,
+          "total": 0,
+          "rate": 0.0
+        },
+        "sidelobe": {
+          "fired": 6,
+          "total": 248,
+          "rate": 0.0242
+        },
+        "ALL": {
+          "fired": 112,
+          "total": 529,
+          "rate": 0.2117
+        },
+        "ghost_o1": {
+          "fired": 73,
+          "total": 161,
+          "rate": 0.4534
+        },
+        "ghost_o2": {
+          "fired": 33,
+          "total": 120,
+          "rate": 0.275
+        }
+      },
+      "FPPI_clean": 0.445,
+      "FPPI_injected": 1.49,
+      "FPPI_delta": 1.045,
+      "n_fp_injected": 298,
+      "n_fp_on_artefact_iou": 107,
+      "n_fp_near_artefact_1.5x": 13,
+      "fp_artefact_frac": 0.4027,
+      "n_new_fp": 230,
+      "n_new_fp_attributed": 109,
+      "new_fp_attributed_frac": 0.4739
+    }
+  }
+}

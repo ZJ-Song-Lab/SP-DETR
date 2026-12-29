@@ -1,0 +1,266 @@
+{
+  "name": "yolov8s_s13",
+  "weights": "runs\\sota\\yolov8s_s13\\weights\\best.pt",
+  "params": 11135987,
+  "params_m": 11.136,
+  "weight_mb": 21.48,
+  "imgsz": 640,
+  "latency_ms_per_image_batch1": 17.07,
+  "device": "NVIDIA GeForce RTX 3050 4GB Laptop GPU",
+  "ssdd_test": {
+    "mAP50_95": 0.6037516639855114,
+    "mAP50": 0.9454040502978893,
+    "mAP75": 0.6841404586796822,
+    "mAR": 0.6703488372093023
+  },
+  "fppi": {
+    "ssdd_clean": 0.4565,
+    "ssdd_injected": 2.0217,
+    "hrsid200_clean": 0.145,
+    "hrsid200_injected": 1.175
+  },
+  "firing": {
+    "ssdd_injected": {
+      "rate": 0.1479,
+      "fired": 25,
+      "total": 169
+    },
+    "hrsid200_injected": {
+      "rate": 0.1815,
+      "fired": 96,
+      "total": 529
+    }
+  },
+  "fppi_detail": {
+    "ssdd_clean": {
+      "conf": 0.3,
+      "iou_thresh": 0.5,
+      "n_images": 46,
+      "gt_recall_proxy": 0.936,
+      "subsets": {
+        "all": {
+          "n_images": 46,
+          "dets_per_img": 4.261,
+          "FPPI": 0.4565,
+          "n_det": 196,
+          "n_fp": 21
+        },
+        "near": {
+          "n_images": 42,
+          "dets_per_img": 4.524,
+          "FPPI": 0.5,
+          "n_det": 190,
+          "n_fp": 21
+        },
+        "off": {
+          "n_images": 1,
+          "dets_per_img": 2.0,
+          "FPPI": 0.0,
+          "n_det": 2,
+          "n_fp": 0
+        },
+        "land_heavy": {
+          "n_images": 3,
+          "dets_per_img": 1.333,
+          "FPPI": 0.0,
+          "n_det": 4,
+          "n_fp": 0
+        }
+      }
+    },
+    "ssdd_injected": {
+      "conf": 0.3,
+      "iou_thresh": 0.5,
+      "n_images": 46,
+      "gt_recall_proxy": 0.8663,
+      "subsets": {
+        "all": {
+          "n_images": 46,
+          "dets_per_img": 5.413,
+          "FPPI": 2.0217,
+          "n_det": 249,
+          "n_fp": 93
+        },
+        "near": {
+          "n_images": 42,
+          "dets_per_img": 5.762,
+          "FPPI": 2.1905,
+          "n_det": 242,
+          "n_fp": 92
+        },
+        "off": {
+          "n_images": 1,
+          "dets_per_img": 3.0,
+          "FPPI": 1.0,
+          "n_det": 3,
+          "n_fp": 1
+        },
+        "land_heavy": {
+          "n_images": 3,
+          "dets_per_img": 1.333,
+          "FPPI": 0.0,
+          "n_det": 4,
+          "n_fp": 0
+        }
+      }
+    },
+    "hrsid200_clean": {
+      "conf": 0.3,
+      "iou_thresh": 0.5,
+      "n_images": 200,
+      "gt_recall_proxy": 0.5008,
+      "subsets": {
+        "all": {
+          "n_images": 200,
+          "dets_per_img": 1.715,
+          "FPPI": 0.145,
+          "n_det": 343,
+          "n_fp": 29
+        },
+        "near": {
+          "n_images": 80,
+          "dets_per_img": 2.3,
+          "FPPI": 0.1875,
+          "n_det": 184,
+          "n_fp": 15
+        },
+        "off": {
+          "n_images": 114,
+          "dets_per_img": 1.333,
+          "FPPI": 0.1228,
+          "n_det": 152,
+          "n_fp": 14
+        },
+        "land_heavy": {
+          "n_images": 6,
+          "dets_per_img": 1.167,
+          "FPPI": 0.0,
+          "n_det": 7,
+          "n_fp": 0
+        }
+      }
+    },
+    "hrsid200_injected": {
+      "conf": 0.3,
+      "iou_thresh": 0.5,
+      "n_images": 200,
+      "gt_recall_proxy": 0.4926,
+      "subsets": {
+        "all": {
+          "n_images": 200,
+          "dets_per_img": 2.71,
+          "FPPI": 1.175,
+          "n_det": 542,
+          "n_fp": 235
+        },
+        "near": {
+          "n_images": 80,
+          "dets_per_img": 4.025,
+          "FPPI": 1.9625,
+          "n_det": 322,
+          "n_fp": 157
+        },
+        "off": {
+          "n_images": 114,
+          "dets_per_img": 1.886,
+          "FPPI": 0.6842,
+          "n_det": 215,
+          "n_fp": 78
+        },
+        "land_heavy": {
+          "n_images": 6,
+          "dets_per_img": 0.833,
+          "FPPI": 0.0,
+          "n_det": 5,
+          "n_fp": 0
+        }
+      }
+    }
+  },
+  "attr_detail": {
+    "ssdd_injected": {
+      "conf": 0.3,
+      "n_images": 46,
+      "n_artefacts_total": 169,
+      "ghost_firing_rate": {
+        "ghost": {
+          "fired": 0,
+          "total": 0,
+          "rate": 0.0
+        },
+        "sidelobe": {
+          "fired": 0,
+          "total": 88,
+          "rate": 0.0
+        },
+        "ALL": {
+          "fired": 25,
+          "total": 169,
+          "rate": 0.1479
+        },
+        "ghost_o1": {
+          "fired": 22,
+          "total": 58,
+          "rate": 0.3793
+        },
+        "ghost_o2": {
+          "fired": 3,
+          "total": 23,
+          "rate": 0.1304
+        }
+      },
+      "FPPI_clean": 0.4565,
+      "FPPI_injected": 2.0217,
+      "FPPI_delta": 1.5652,
+      "n_fp_injected": 93,
+      "n_fp_on_artefact_iou": 25,
+      "n_fp_near_artefact_1.5x": 9,
+      "fp_artefact_frac": 0.3656,
+      "n_new_fp": 76,
+      "n_new_fp_attributed": 30,
+      "new_fp_attributed_frac": 0.3947
+    },
+    "hrsid200_injected": {
+      "conf": 0.3,
+      "n_images": 200,
+      "n_artefacts_total": 529,
+      "ghost_firing_rate": {
+        "ghost": {
+          "fired": 0,
+          "total": 0,
+          "rate": 0.0
+        },
+        "sidelobe": {
+          "fired": 4,
+          "total": 248,
+          "rate": 0.0161
+        },
+        "ALL": {
+          "fired": 96,
+          "total": 529,
+          "rate": 0.1815
+        },
+        "ghost_o1": {
+          "fired": 60,
+          "total": 161,
+          "rate": 0.3727
+        },
+        "ghost_o2": {
+          "fired": 32,
+          "total": 120,
+          "rate": 0.2667
+        }
+      },
+      "FPPI_clean": 0.145,
+      "FPPI_injected": 1.175,
+      "FPPI_delta": 1.03,
+      "n_fp_injected": 235,
+      "n_fp_on_artefact_iou": 94,
+      "n_fp_near_artefact_1.5x": 5,
+      "fp_artefact_frac": 0.4213,
+      "n_new_fp": 210,
+      "n_new_fp_attributed": 96,
+      "new_fp_attributed_frac": 0.4571
+    }
+  }
+}

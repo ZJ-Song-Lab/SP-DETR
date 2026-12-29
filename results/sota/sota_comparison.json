@@ -1,0 +1,246 @@
+{
+  "protocol": {
+    "train": 928,
+    "val": 232,
+    "test": 46,
+    "epochs": 100,
+    "patience": 25,
+    "seed": 13,
+    "imgsz": 640,
+    "pretrained": "COCO (Ultralytics official weights)",
+    "selection": "val best.pt; test never used for model selection",
+    "map": "COCOeval bbox, score>=0.05, maxDets=100",
+    "fppi": "conf=0.3, IoU=0.5, same land cache v2",
+    "firing": "conf=0.3, art IoU=0.3, physical GT IoU<0.5"
+  },
+  "inputs": {
+    "gt_test": {
+      "path": "dataset_ssdd\\test\\_annotations.coco.json",
+      "sha256": "07c85af63465d1e6a0253e15e9b8edd1ccc3ef77fe91a75ea4282e1dc62d9698"
+    },
+    "artifact_sha256": [
+      {
+        "path": "remote_artifacts\\eval_acm\\base_main\\coco_results_test_nosuppress.json",
+        "sha256": "0d387cbc50bf9934c3bd6ccd83adb9d6fcf89f0ca18b04e80bff756603c88190"
+      },
+      {
+        "path": "remote_artifacts\\eval_acm\\acm_main\\coco_results_test.json",
+        "sha256": "44eb6572ae0c7404e9e10d7d85f4426775db96acb18db82fadb3361a2a920e4d"
+      },
+      {
+        "path": "runs\\sota\\yolo11n_s13\\eval\\summary.json",
+        "sha256": "5f938fe944430172e6600b08f91843eaddd05984766e23a67039474d421df301"
+      },
+      {
+        "path": "runs\\sota\\yolov8s_s13\\eval\\summary.json",
+        "sha256": "14a2a2a332e3291558ca8ba4e621793704fffb90e26b86f5e1993fe017609ce9"
+      },
+      {
+        "path": "runs\\sota\\yolo11s_s13\\eval\\summary.json",
+        "sha256": "d16b52e2e67f343ac1afd2aeec0d2c2b47efdf76b8aedadf92ebe8119a7dd369"
+      },
+      {
+        "path": "runs\\sota\\yolo26s_s13\\eval\\summary.json",
+        "sha256": "606b21c2195b73269f706876e662fa2882bc60e422c3160b26f0e9bb0f43f71f"
+      },
+      {
+        "path": "runs\\sota\\yolo12s_s13\\eval\\summary.json",
+        "sha256": "03ed2881ff7f2384966ee45ded48263ec60a095b1dc9f95ef9e1dbbd20fc93ba"
+      },
+      {
+        "path": "runs\\sota\\yolov13s_s13\\eval\\summary.json",
+        "sha256": "912ecd747ab9b26db72add71672fce09f282ee850581db4d8a8f956136a7dbd7"
+      },
+      {
+        "path": "runs\\sota\\rtdetr_l_s13\\eval\\summary.json",
+        "sha256": "f94dc0a17e36371013c1075b8a5abc72a53722da4d4557ff77c047e7bcb46b45"
+      },
+      {
+        "path": "runs\\sota\\dfine_s_s13\\eval\\summary.json",
+        "sha256": "4c374e491985fd79102cb899f94bcd85e263b0655bce3269876082a9b8111429"
+      },
+      {
+        "path": "runs\\sota\\rtdetr_l_s13_512\\eval\\summary.json",
+        "sha256": "227fa4c5e602a651b0a4cb697d27515f4dee21ec89946c4019e8524650c482c4"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "method": "Host (RF-DETR-N)",
+      "family": "DETR (ours/reference)",
+      "params_m": 30.3,
+      "input_size": 512,
+      "batch": 16,
+      "test_map50_95": 0.6207807327670457,
+      "test_ap50": 0.9336102481074073,
+      "ssdd_clean_fppi": 0.3913,
+      "ssdd_inj_fppi": 2.0217,
+      "hrsid_clean_fppi": 0.17,
+      "hrsid_inj_fppi": 1.145,
+      "ssdd_firing_pct": 13.61,
+      "hrsid_firing_pct": 19.09,
+      "source": "remote_artifacts\\eval_acm\\base_main\\coco_results_test_nosuppress.json"
+    },
+    {
+      "method": "SP-DETR-N (PV)",
+      "family": "DETR (ours/reference)",
+      "params_m": 30.3,
+      "input_size": 512,
+      "batch": 16,
+      "test_map50_95": 0.6368492460956117,
+      "test_ap50": 0.9322327798130258,
+      "ssdd_clean_fppi": 0.3696,
+      "ssdd_inj_fppi": 0.413,
+      "hrsid_clean_fppi": 0.14,
+      "hrsid_inj_fppi": 0.185,
+      "ssdd_firing_pct": 2.37,
+      "hrsid_firing_pct": 2.08,
+      "source": "remote_artifacts\\eval_acm\\acm_main\\coco_results_test.json"
+    },
+    {
+      "method": "YOLO11n",
+      "family": "YOLO",
+      "params_m": 2.605,
+      "input_size": 640,
+      "batch": 8,
+      "test_map50_95": 0.6084393988995066,
+      "test_ap50": 0.9277411174525865,
+      "ssdd_clean_fppi": 0.5217,
+      "ssdd_inj_fppi": 1.8696,
+      "hrsid_clean_fppi": 0.2,
+      "hrsid_inj_fppi": 1.245,
+      "ssdd_firing_pct": 13.020000000000001,
+      "hrsid_firing_pct": 18.15,
+      "source": "runs\\sota\\yolo11n_s13\\eval\\summary.json"
+    },
+    {
+      "method": "YOLOv8s",
+      "family": "YOLO",
+      "params_m": 11.136,
+      "input_size": 640,
+      "batch": 8,
+      "test_map50_95": 0.6037516639855114,
+      "test_ap50": 0.9454040502978893,
+      "ssdd_clean_fppi": 0.4565,
+      "ssdd_inj_fppi": 2.0217,
+      "hrsid_clean_fppi": 0.145,
+      "hrsid_inj_fppi": 1.175,
+      "ssdd_firing_pct": 14.790000000000001,
+      "hrsid_firing_pct": 18.15,
+      "source": "runs\\sota\\yolov8s_s13\\eval\\summary.json"
+    },
+    {
+      "method": "YOLO11s",
+      "family": "YOLO",
+      "params_m": 9.428,
+      "input_size": 640,
+      "batch": 8,
+      "test_map50_95": 0.6064290737617516,
+      "test_ap50": 0.929837973051222,
+      "ssdd_clean_fppi": 0.4565,
+      "ssdd_inj_fppi": 2.1087,
+      "hrsid_clean_fppi": 0.21,
+      "hrsid_inj_fppi": 1.08,
+      "ssdd_firing_pct": 15.98,
+      "hrsid_firing_pct": 17.580000000000002,
+      "source": "runs\\sota\\yolo11s_s13\\eval\\summary.json"
+    },
+    {
+      "method": "YOLO26s",
+      "family": "YOLO",
+      "params_m": 9.949,
+      "input_size": 640,
+      "batch": 8,
+      "test_map50_95": 0.6194132058065454,
+      "test_ap50": 0.9507491975838747,
+      "ssdd_clean_fppi": 0.5,
+      "ssdd_inj_fppi": 2.0435,
+      "hrsid_clean_fppi": 0.195,
+      "hrsid_inj_fppi": 1.215,
+      "ssdd_firing_pct": 14.2,
+      "hrsid_firing_pct": 17.580000000000002,
+      "source": "runs\\sota\\yolo26s_s13\\eval\\summary.json"
+    },
+    {
+      "method": "YOLOv12s",
+      "family": "YOLO",
+      "params_m": 9.254,
+      "input_size": 640,
+      "batch": 8,
+      "test_map50_95": 0.590485585575761,
+      "test_ap50": 0.9066141557796351,
+      "ssdd_clean_fppi": 0.5435,
+      "ssdd_inj_fppi": 1.8261,
+      "hrsid_clean_fppi": 0.32,
+      "hrsid_inj_fppi": 1.36,
+      "ssdd_firing_pct": 14.2,
+      "hrsid_firing_pct": 18.34,
+      "source": "runs\\sota\\yolo12s_s13\\eval\\summary.json"
+    },
+    {
+      "method": "YOLOv13s",
+      "family": "YOLO",
+      "params_m": 9.553,
+      "input_size": 640,
+      "batch": 8,
+      "test_map50_95": 0.565656338731761,
+      "test_ap50": 0.9237834743589829,
+      "ssdd_clean_fppi": 0.4565,
+      "ssdd_inj_fppi": 1.8696,
+      "hrsid_clean_fppi": 0.235,
+      "hrsid_inj_fppi": 1.4,
+      "ssdd_firing_pct": 11.24,
+      "hrsid_firing_pct": 18.709999999999997,
+      "source": "runs\\sota\\yolov13s_s13\\eval\\summary.json"
+    },
+    {
+      "method": "RT-DETR-l",
+      "family": "DETR",
+      "params_m": 32.808,
+      "input_size": 640,
+      "batch": 8,
+      "test_map50_95": 0.6500674092551197,
+      "test_ap50": 0.9434499419953838,
+      "ssdd_clean_fppi": 0.8261,
+      "ssdd_inj_fppi": 3.1739,
+      "hrsid_clean_fppi": 0.39,
+      "hrsid_inj_fppi": 1.41,
+      "ssdd_firing_pct": 15.379999999999999,
+      "hrsid_firing_pct": 17.77,
+      "source": "runs\\sota\\rtdetr_l_s13\\eval\\summary.json"
+    },
+    {
+      "method": "D-FINE-S",
+      "family": "DETR",
+      "params_m": 10.22,
+      "input_size": 640,
+      "batch": 8,
+      "test_map50_95": 0.6785234609098748,
+      "test_ap50": 0.9676392040390523,
+      "ssdd_clean_fppi": 0.9565,
+      "ssdd_inj_fppi": 3.2391,
+      "hrsid_clean_fppi": 0.445,
+      "hrsid_inj_fppi": 1.49,
+      "ssdd_firing_pct": 18.34,
+      "hrsid_firing_pct": 21.17,
+      "source": "runs\\sota\\dfine_s_s13\\eval\\summary.json"
+    },
+    {
+      "method": "RT-DETR-l (512)",
+      "family": "DETR",
+      "params_m": 32.808,
+      "input_size": 512,
+      "batch": 8,
+      "test_map50_95": 0.622022872537053,
+      "test_ap50": 0.9320845432491787,
+      "ssdd_clean_fppi": 1.3696,
+      "ssdd_inj_fppi": 3.7609,
+      "hrsid_clean_fppi": 0.535,
+      "hrsid_inj_fppi": 1.66,
+      "ssdd_firing_pct": 15.98,
+      "hrsid_firing_pct": 18.9,
+      "source": "runs\\sota\\rtdetr_l_s13_512\\eval\\summary.json"
+    }
+  ]
+}

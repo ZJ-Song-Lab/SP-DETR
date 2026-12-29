@@ -1,0 +1,58 @@
+{
+  "started": "2026-12-24 12:53:44",
+  "items": [
+    {
+      "name": "yolo11n_s13",
+      "weights": "D:\\3-dinghuibianyuan\\code\\weights\\sota\\yolo11n.pt",
+      "weight_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "batch": 8,
+      "workers": 2,
+      "train_rc": 0,
+      "best_sha256": "11c9ea978e183e254c4073c73acaa30f508f91ca8f9575b0329a4de03cf0fe37",
+      "status": "evaluated",
+      "eval_rc": 0
+    },
+    {
+      "name": "yolov8s_s13",
+      "weights": "D:\\3-dinghuibianyuan\\code\\weights\\sota\\yolov8s.pt",
+      "weight_sha256": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a",
+      "batch": 8,
+      "workers": 2,
+      "train_rc": 0,
+      "best_sha256": "1ac06534701bf5f8283007bc17e08023881d99632ac1d4c00bec2b4d14a229c4",
+      "status": "evaluated",
+      "eval_rc": 0
+    },
+    {
+      "name": "yolo11s_s13",
+      "weights": "D:\\3-dinghuibianyuan\\code\\weights\\sota\\yolo11s.pt",
+      "weight_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+      "batch": 8,
+      "workers": 2,
+      "train_rc": 0,
+      "best_sha256": "dbe43602ea1e3b75487ab5ad1a7db1f440dfadb60d3880bbea0938e52696df35",
+      "status": "evaluated",
+      "eval_rc": 0
+    },
+    {
+      "name": "yolo26s_s13",
+      "weights": "D:\\3-dinghuibianyuan\\code\\weights\\sota\\yolo26s.pt",
+      "weight_sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+      "batch": 8,
+      "workers": 2,
+      "train_rc": 0,
+      "best_sha256": "919606db01a2126c497dec6bd6ca092cc73f44e5afbf8e58f6c6f1ee5f8044bc",
+      "status": "evaluated",
+      "eval_rc": 0
+    },
+    {
+      "name": "rtdetr_l_s13",
+      "weights": "D:\\3-dinghuibianyuan\\code\\weights\\sota\\rtdetr-l.pt",
+      "weight_sha256": "6de60b10d4bc566f00cda0f5b4d64afe4b66d48dc9695d2171effb7859d8e73f",
+      "batch": 4,
+      "workers": 2,
+      "status": "blocked_dir_exists"
+    }
+  ],
+  "finished": "2026-12-24 16:09:07"
+}

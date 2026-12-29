@@ -1,0 +1,3 @@
+﻿dataset,file,n_gt,n_artefacts,mean_artefact_change_8bit,outside_artefact_change_8bit,artefact_to_outside_change_ratio,focus_artefact_change_8bit,roi_xyxy
+SSDD,001031.jpg,3,4,22.810710139318886,2.4796787480407763,6.555406918573272,45.9671052631579,"[212, 0, 471, 190]"
+HRSID,P0112_1800_2600_9000_9800.jpg,1,3,23.086543920970154,1.313801876166697,9.977753133824017,65.84371584699454,"[15, 441, 296, 711]"

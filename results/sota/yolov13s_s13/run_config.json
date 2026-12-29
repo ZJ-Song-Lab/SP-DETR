@@ -1,0 +1,16 @@
+{
+  "name": "yolov13s_s13",
+  "weights": "weights\\sota\\yolov13s.pt",
+  "params": 9553344,
+  "protocol": {
+    "epochs": 100,
+    "patience": 25,
+    "imgsz": 640,
+    "batch": 8,
+    "seed": 13,
+    "data": "C:\\Users\\<server-user>\\Documents\\code\\dataset_ssdd_yolo\\data.yaml",
+    "optimizer": "auto (Ultralytics official defaults)",
+    "framework": "Ultralytics 8.3.63 with official YOLOv13 repo",
+    "resume": "resumed once from weights/last.pt after an external torch DLL interruption; final model trained to epoch 100"
+  }
+}

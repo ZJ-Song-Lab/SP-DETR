@@ -1,0 +1,149 @@
+{
+  "python": "3.12.10",
+  "torch": "2.5.1+cu121",
+  "ultralytics": "8.4.189",
+  "numpy": "2.5.3",
+  "matplotlib": "3.11.1",
+  "gpu": "NVIDIA GeForce RTX 3050 4GB Laptop GPU",
+  "gpu_total_gb": 4.29,
+  "disk_free_gb": 62.0,
+  "train_cfg": {
+    "data": "dataset_ssdd_yolo/data.yaml",
+    "data_sha256": "137c8ba2008999b6f9db3f67c7556591822d3a572e92e09f5b9c96bcad0a8a4a",
+    "epochs": 100,
+    "patience": 25,
+    "seed": 13,
+    "imgsz": 640,
+    "optimizer": "auto",
+    "pretrained": "COCO",
+    "amp": true,
+    "deterministic": true,
+    "selection": "val best.pt",
+    "model_selection_test_usage": "none"
+  },
+  "eval_cfg": {
+    "map": "COCOeval bbox, score>=0.05, maxDets=100, official test GT",
+    "fppi": "conf=0.3, IoU=0.5, same land cache (land_cache_v2.json)",
+    "firing": "conf=0.3, art IoU=0.3, physical GT IoU<0.5",
+    "pred_conf_low": 0.001,
+    "pred_iou": 0.7,
+    "pred_max_det": 300
+  },
+  "checks": {
+    "splits": {
+      "train": {
+        "images": 928,
+        "boxes": 2041,
+        "category": {
+          "id": 0,
+          "name": "ship",
+          "supercategory": "ship"
+        },
+        "gt": "dataset_ssdd\\train\\_annotations.coco.json",
+        "gt_sha256": "6b955357da34d44b7e5fe84ae35fc79ea317c1e5e3408c20440bd830101599ef"
+      },
+      "valid": {
+        "images": 232,
+        "boxes": 546,
+        "category": {
+          "id": 0,
+          "name": "ship",
+          "supercategory": "ship"
+        },
+        "gt": "dataset_ssdd\\valid\\_annotations.coco.json",
+        "gt_sha256": "bae6e165ee98ee72bf74376543868d516ddf4b16541dfd11382d6b623368ab73"
+      },
+      "test": {
+        "images": 46,
+        "boxes": 172,
+        "category": {
+          "id": 0,
+          "name": "ship",
+          "supercategory": "ship"
+        },
+        "gt": "dataset_ssdd\\test\\_annotations.coco.json",
+        "gt_sha256": "07c85af63465d1e6a0253e15e9b8edd1ccc3ef77fe91a75ea4282e1dc62d9698"
+      }
+    },
+    "eval_sets": {
+      "ssdd_clean": {
+        "images": 46,
+        "boxes": 172,
+        "gt": "runs\\ghost_evalset\\ssdd_clean\\_annotations.coco.json",
+        "gt_sha256": "4871bb0a716c75f8b3f3fc79f39ad93dbd5ed21a5cff3c1e6852ef3ed3144706"
+      },
+      "ssdd_inj": {
+        "images": 46,
+        "boxes": 172,
+        "gt": "runs\\ghost_evalset\\ssdd_inj\\_annotations.coco.json",
+        "gt_sha256": "4871bb0a716c75f8b3f3fc79f39ad93dbd5ed21a5cff3c1e6852ef3ed3144706",
+        "artefact_images": 36,
+        "artefacts_sha256": "297f8601a7f10cdedbf7ad54943a52305f6fd6a67baaf6e00c7e7f1741680ffe"
+      },
+      "hrs200_clean": {
+        "images": 200,
+        "boxes": 611,
+        "gt": "runs\\ghost_evalset\\hrs200_clean\\_annotations.coco.json",
+        "gt_sha256": "e0f8663e7173b3dec409fd5671cf63980fcfb27346e5ae1a44a75ad80a845fc3"
+      },
+      "hrs200_inj": {
+        "images": 200,
+        "boxes": 611,
+        "gt": "runs\\ghost_evalset\\hrs200_inj\\_annotations.coco.json",
+        "gt_sha256": "e0f8663e7173b3dec409fd5671cf63980fcfb27346e5ae1a44a75ad80a845fc3",
+        "artefact_images": 111,
+        "artefacts_sha256": "b0b2cfe1b5366596b062edbd5bc94a36b5cae1473b559f1b113a8618e9f87d1b"
+      }
+    }
+  },
+  "models": [
+    {
+      "run": "yolo11n_s13",
+      "label": "YOLO11n",
+      "weights": "weights/sota/yolo11n.pt",
+      "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "size_mb": 5.35,
+      "batch": 8,
+      "workers": 2
+    },
+    {
+      "run": "yolov8s_s13",
+      "label": "YOLOv8s",
+      "weights": "weights/sota/yolov8s.pt",
+      "weights_sha256": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a",
+      "size_mb": 21.54,
+      "batch": 8,
+      "workers": 2
+    },
+    {
+      "run": "yolo11s_s13",
+      "label": "YOLO11s",
+      "weights": "weights/sota/yolo11s.pt",
+      "weights_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+      "size_mb": 18.42,
+      "batch": 8,
+      "workers": 2
+    },
+    {
+      "run": "yolo26s_s13",
+      "label": "YOLO26s",
+      "weights": "weights/sota/yolo26s.pt",
+      "weights_sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+      "size_mb": 19.48,
+      "batch": 8,
+      "workers": 2
+    },
+    {
+      "run": "rtdetr_l_s13",
+      "label": "RT-DETR-l",
+      "weights": "weights/sota/rtdetr-l.pt",
+      "weights_sha256": "6de60b10d4bc566f00cda0f5b4d64afe4b66d48dc9695d2171effb7859d8e73f",
+      "size_mb": 63.43,
+      "batch": 4,
+      "workers": 2
+    }
+  ],
+  "queue_script": "sota/run_queue.py",
+  "eval_script": "sota/eval_sota.py",
+  "compile_script": "sota/compile_sota.py"
+}

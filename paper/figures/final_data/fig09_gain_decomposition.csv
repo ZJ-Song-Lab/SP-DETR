@@ -1,0 +1,4 @@
+﻿metric,host,sp_no_pv,sp_with_pv,train_side_delta,pv_delta
+SSDD test mAP$_{50:95}$,0.6207807327670457,0.6401766074259355,0.6368492460956117,0.01939587465888981,-0.0033273613303238525
+FPPI at SSDD-injected,2.0217,0.413,0.413,-1.6087,0.0
+FPPI at HRSID-injected (zero-shot),1.145,0.185,0.185,-0.96,0.0
